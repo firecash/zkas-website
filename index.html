@@ -3,19 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ZKas — private money, one block per second</title>
-<meta name="description" content="ZKas is a privacy-by-default proof-of-work BlockDAG: every payment shielded by construction, ~1-second settlement, merge-mined with Kaspa.">
+<title>ZKas (ZKAS): private money, one block per second</title>
+<meta name="description" content="ZKas (ZKAS) is private proof-of-work money: every payment shielded with Orchard zero-knowledge proofs, settled in about a second, merge-mined with Kaspa.">
+<link rel="canonical" href="https://zkas.info/">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#060d0b">
 <link rel="icon" type="image/png" href="/logo-192.png">
 <link rel="apple-touch-icon" href="/logo-180.png">
-<meta property="og:title" content="ZKas — private money, one block per second">
-<meta property="og:description" content="A shielded proof-of-work BlockDAG, merge-mined with Kaspa. Private by construction.">
-<meta property="og:image" content="https://zkas.info/logo.png">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ZKas">
+<meta property="og:url" content="https://zkas.info/">
+<meta property="og:title" content="ZKas (ZKAS): private money, one block per second">
+<meta property="og:description" content="Private by construction: every payment shielded, settled in about a second, merge-mined with Kaspa.">
+<meta property="og:image" content="https://zkas.info/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZKas logo. Private money. One block per second.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ZKas_X">
+<meta name="twitter:title" content="ZKas (ZKAS): private money, one block per second">
+<meta name="twitter:description" content="Private by construction: every payment shielded, settled in about a second, merge-mined with Kaspa.">
+<meta name="twitter:image" content="https://zkas.info/og-image.png">
+<link rel="alternate" hreflang="x-default" href="https://zkas.info/">
+<link rel="alternate" hreflang="en" href="https://zkas.info/">
+<link rel="alternate" hreflang="es" href="https://zkas.info/?lang=es">
+<link rel="alternate" hreflang="pt" href="https://zkas.info/?lang=pt">
+<link rel="alternate" hreflang="fr" href="https://zkas.info/?lang=fr">
+<link rel="alternate" hreflang="de" href="https://zkas.info/?lang=de">
+<link rel="alternate" hreflang="it" href="https://zkas.info/?lang=it">
+<link rel="alternate" hreflang="nl" href="https://zkas.info/?lang=nl">
+<link rel="alternate" hreflang="pl" href="https://zkas.info/?lang=pl">
+<link rel="alternate" hreflang="uk" href="https://zkas.info/?lang=uk">
+<link rel="alternate" hreflang="ru" href="https://zkas.info/?lang=ru">
+<link rel="alternate" hreflang="tr" href="https://zkas.info/?lang=tr">
+<link rel="alternate" hreflang="ar" href="https://zkas.info/?lang=ar">
+<link rel="alternate" hreflang="fa" href="https://zkas.info/?lang=fa">
+<link rel="alternate" hreflang="ur" href="https://zkas.info/?lang=ur">
+<link rel="alternate" hreflang="hi" href="https://zkas.info/?lang=hi">
+<link rel="alternate" hreflang="bn" href="https://zkas.info/?lang=bn">
+<link rel="alternate" hreflang="id" href="https://zkas.info/?lang=id">
+<link rel="alternate" hreflang="vi" href="https://zkas.info/?lang=vi">
+<link rel="alternate" hreflang="th" href="https://zkas.info/?lang=th">
+<link rel="alternate" hreflang="zh" href="https://zkas.info/?lang=zh">
+<link rel="alternate" hreflang="zh-TW" href="https://zkas.info/?lang=zh-TW">
+<link rel="alternate" hreflang="ja" href="https://zkas.info/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://zkas.info/?lang=ko">
+<link rel="alternate" hreflang="fil" href="https://zkas.info/?lang=fil">
+<link rel="preconnect" href="https://explorer.zkas.info" crossorigin>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"ZKas","url":"https://zkas.info/","logo":"https://zkas.info/logo-192.png","description":"ZKas (ZKAS) is private proof-of-work money: every payment shielded with Orchard zero-knowledge proofs, settled in about a second, merge-mined with Kaspa.","sameAs":["https://x.com/ZKas_X","https://t.me/zkasofficial","https://discord.gg/jysMS4XNFT","https://zkas.info/code"]},{"@context":"https://schema.org","@type":"WebSite","name":"ZKas","url":"https://zkas.info/","inLanguage":["en","es","pt","fr","de","it","nl","pl","uk","ru","tr","ar","fa","ur","hi","bn","id","vi","th","zh","zh-TW","ja","ko","fil"]}]</script>
 <link rel="preload" href="/fonts/clashdisplay-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/generalsans-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');(function(){var L=['en','es','pt','fr','de','it','nl','pl','uk','ru','tr','ar','fa','ur','hi','bn','id','vi','th','zh','zh-TW','ja','ko','fil'],h=document.documentElement,pick=null,q=null;function nm(l){if(!l)return null;l=String(l).toLowerCase();if(l.indexOf('zh')===0)return /tw|hk|mo|hant/.test(l)?'zh-TW':'zh';if(l==='tl'||l.indexOf('tl-')===0||l.indexOf('fil')===0)return 'fil';var b=l.split('-')[0];return L.indexOf(b)>=0?b:null}try{q=new URLSearchParams(location.search).get('lang')}catch(e){}pick=nm(q);if(!pick){try{pick=nm(localStorage.getItem('zkas-lang2'))}catch(e){}}if(!pick){var ns=[],i;try{ns.push(Intl.DateTimeFormat().resolvedOptions().locale)}catch(e){}ns=ns.concat(navigator.language||[],navigator.userLanguage||[],navigator.languages||[]);for(i=0;i<ns.length&&!pick;i++){var x=String(ns[i]||'').toLowerCase();if(x.indexOf('en')===0)break;pick=nm(x)}if(!pick){try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'',T={es:'Madrid|Mexico_City|Bogota|Lima|Santiago|Buenos_Aires|Caracas|Montevideo|Asuncion|La_Paz|Guayaquil|Guatemala|El_Salvador|Tegucigalpa|Managua|Costa_Rica|Panama|Havana|Santo_Domingo|Canary|Ceuta|Monterrey|Merida|Chihuahua|Tijuana|Cancun|Hermosillo|Mazatlan',pt:'Lisbon|Sao_Paulo|Fortaleza|Recife|Bahia|Belem|Manaus|Cuiaba|Porto_Velho|Boa_Vista|Rio_Branco|Maceio|Araguaina|Campo_Grande|Santarem|Noronha|Azores|Madeira|Luanda|Maputo',fr:'Paris|Brussels|Luxembourg|Monaco|Abidjan|Dakar|Algiers|Tunis|Casablanca|Kinshasa|Douala|Libreville|Bamako|Niamey|Ouagadougou|Conakry|Lome|Porto-Novo|Ndjamena|Bangui|Brazzaville|Port-au-Prince|Martinique|Guadeloupe|Reunion|Noumea|Tahiti',de:'Berlin|Vienna|Zurich|Busingen|Vaduz',it:'Rome|San_Marino|Vatican',nl:'Amsterdam|Paramaribo|Curacao|Aruba',pl:'Warsaw',uk:'Kiev|Kyiv|Uzhgorod|Zaporozhye|Simferopol',ru:'Moscow|Volgograd|Kirov|Samara|Saratov|Ulyanovsk|Astrakhan|Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr|Kaliningrad|Minsk|Almaty|Qostanay|Bishkek',tr:'Istanbul',ar:'Riyadh|Dubai|Qatar|Bahrain|Kuwait|Baghdad|Amman|Beirut|Damascus|Cairo|Tripoli|Khartoum|Aden|Muscat|Gaza|Hebron|Nouakchott',fa:'Tehran|Kabul',ur:'Karachi',hi:'Kolkata|Calcutta',bn:'Dhaka',id:'Jakarta|Pontianak|Makassar|Jayapura',vi:'Ho_Chi_Minh|Saigon',th:'Bangkok',zh:'Shanghai|Chongqing|Harbin|Urumqi|Macau',ko:'Seoul',ja:'Tokyo','zh-TW':'Taipei|Hong_Kong',fil:'Manila'},k,city=tz.split('/').pop();if(/^en-us$/i.test(String(ns[0]||''))&&(navigator.languages||[]).length<=1){for(k in T){if(('|'+T[k]+'|').indexOf('|'+city+'|')>=0){pick=k;break}}}}catch(e){}}}pick=pick||'en';window.__zkLang=pick;h.setAttribute('lang',pick);if(pick!=='en'){h.classList.add('i18n-wait');if(['ar','fa','ur'].indexOf(pick)>=0)h.classList.add('rtl');setTimeout(function(){h.classList.remove('i18n-wait')},1800)}})();try{var s=localStorage.getItem('zkas-theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}</script>
+<script>document.documentElement.classList.add('js');(function(){var L=['en','es','pt','fr','de','it','nl','pl','uk','ru','tr','ar','fa','ur','hi','bn','id','vi','th','zh','zh-TW','ja','ko','fil'],h=document.documentElement,pick=null,q=null;function nm(l){if(!l)return null;l=String(l).toLowerCase();if(l.indexOf('zh')===0)return /tw|hk|mo|hant/.test(l)?'zh-TW':'zh';if(l==='tl'||l.indexOf('tl-')===0||l.indexOf('fil')===0)return 'fil';var b=l.split('-')[0];return L.indexOf(b)>=0?b:null}try{q=new URLSearchParams(location.search).get('lang')}catch(e){}pick=nm(q);if(!pick){try{pick=nm(localStorage.getItem('zkas-lang2'))}catch(e){}}if(!pick){var ns=[],i;try{ns.push(Intl.DateTimeFormat().resolvedOptions().locale)}catch(e){}ns=ns.concat(navigator.language||[],navigator.userLanguage||[],navigator.languages||[]);for(i=0;i<ns.length&&!pick;i++){var x=String(ns[i]||'').toLowerCase();if(x.indexOf('en')===0)break;pick=nm(x)}if(!pick){try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'',T={es:'Madrid|Mexico_City|Bogota|Lima|Santiago|Buenos_Aires|Caracas|Montevideo|Asuncion|La_Paz|Guayaquil|Guatemala|El_Salvador|Tegucigalpa|Managua|Costa_Rica|Panama|Havana|Santo_Domingo|Canary|Ceuta|Monterrey|Merida|Chihuahua|Tijuana|Cancun|Hermosillo|Mazatlan',pt:'Lisbon|Sao_Paulo|Fortaleza|Recife|Bahia|Belem|Manaus|Cuiaba|Porto_Velho|Boa_Vista|Rio_Branco|Maceio|Araguaina|Campo_Grande|Santarem|Noronha|Azores|Madeira|Luanda|Maputo',fr:'Paris|Brussels|Luxembourg|Monaco|Abidjan|Dakar|Algiers|Tunis|Casablanca|Kinshasa|Douala|Libreville|Bamako|Niamey|Ouagadougou|Conakry|Lome|Porto-Novo|Ndjamena|Bangui|Brazzaville|Port-au-Prince|Martinique|Guadeloupe|Reunion|Noumea|Tahiti',de:'Berlin|Vienna|Zurich|Busingen|Vaduz',it:'Rome|San_Marino|Vatican',nl:'Amsterdam|Paramaribo|Curacao|Aruba',pl:'Warsaw',uk:'Kiev|Kyiv|Uzhgorod|Zaporozhye|Simferopol',ru:'Moscow|Volgograd|Kirov|Samara|Saratov|Ulyanovsk|Astrakhan|Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr|Kaliningrad|Minsk|Almaty|Qostanay|Bishkek',tr:'Istanbul',ar:'Riyadh|Dubai|Qatar|Bahrain|Kuwait|Baghdad|Amman|Beirut|Damascus|Cairo|Tripoli|Khartoum|Aden|Muscat|Gaza|Hebron|Nouakchott',fa:'Tehran|Kabul',ur:'Karachi',hi:'Kolkata|Calcutta',bn:'Dhaka',id:'Jakarta|Pontianak|Makassar|Jayapura',vi:'Ho_Chi_Minh|Saigon',th:'Bangkok',zh:'Shanghai|Chongqing|Harbin|Urumqi|Macau',ko:'Seoul',ja:'Tokyo','zh-TW':'Taipei|Hong_Kong',fil:'Manila'},k,city=tz.split('/').pop();if(/^en-us$/i.test(String(ns[0]||''))&&(navigator.languages||[]).length<=1){for(k in T){if(('|'+T[k]+'|').indexOf('|'+city+'|')>=0){pick=k;break}}}}catch(e){}}}pick=pick||'en';window.__zkLang=pick;h.setAttribute('lang',pick);if(pick!=='en'){h.classList.add('i18n-wait');if(['ar','fa','ur'].indexOf(pick)>=0)h.classList.add('rtl');setTimeout(function(){h.classList.remove('i18n-wait')},1800)}})();try{var s=localStorage.getItem('zkas-theme');document.documentElement.setAttribute('data-theme',s||'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}</script>
 <style>
 @font-face{font-family:'Clash Display';font-weight:500;font-style:normal;font-display:swap;src:url('/fonts/clashdisplay-500.woff2') format('woff2')}
 @font-face{font-family:'Clash Display';font-weight:600;font-style:normal;font-display:swap;src:url('/fonts/clashdisplay-600.woff2') format('woff2')}
@@ -47,7 +86,7 @@
   --bg:#eef2f0; --bg-2:#e6ece9; --panel:#f9fbfa; --panel-2:#eef3f1; --rail:#e9efec;
   --line:#c5d1cd; --line-soft:#d9e2de; --hair:rgba(10,120,106,.06);
   --fg:#0f1d17; --muted:#3d564d; --faint:#5f746b;
-  --mint:#0a8b7c; --cyan:#0d8aa8; --lime:#5c8a12;
+  --mint:#077a6d; --cyan:#0a6f8a; --lime:#4d7410;
   --grad:linear-gradient(118deg,#0a8b7c,#0d8aa8);
   --mint-soft:rgba(10,139,124,.08); --mint-line:rgba(10,139,124,.28);
   --glow:0 0 38px rgba(10,139,124,.12); --btn-ink:#fff;
@@ -62,6 +101,7 @@ h1,h2,h3,h4{margin:0;text-wrap:balance}
 button{font-family:inherit}
 :focus-visible{outline:2px solid var(--mint);outline-offset:2px;border-radius:5px}
 ::selection{background:rgba(24,216,189,.26);color:#fff}
+[data-theme="light"] ::selection{background:rgba(7,122,109,.18);color:var(--fg)}
 .mono{font-family:var(--mono)}
 .tnum{font-variant-numeric:tabular-nums}
 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -225,7 +265,24 @@ h2,h3,h4{overflow-wrap:break-word;hyphens:auto}
 .rmini .sht{display:none}
 .rm-strip{display:flex;align-items:center;justify-content:flex-end;gap:2px;width:118px;overflow:hidden}
 .rm-strip i{flex:0 0 auto;width:6px;height:6px;border-radius:1.5px;background:var(--grad);box-shadow:0 0 5px rgba(24,216,189,.5)}
-.rm-strip i.pop{animation:rpop .5s cubic-bezier(.34,1.56,.64,1)}
+.rm-strip{height:100%;align-items:center}
+.rm-strip i{position:relative}
+.rm-strip i.pop{animation:rdropS .6s linear both}
+.rm-strip i.pop::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:16px;border-radius:2px;pointer-events:none;
+  background:linear-gradient(to top,rgba(24,216,189,.6),transparent);animation:rstreak .6s linear both}
+@keyframes rdropS{0%{transform:translateY(-24px);opacity:0;animation-timing-function:cubic-bezier(.55,0,1,.45)}12%{opacity:1}
+  60%{transform:translateY(0);animation-timing-function:ease-out}72%{transform:scale(1.5,.6)}86%{transform:translateY(-1px) scale(.9,1.1)}100%{transform:none}}
+.rm-z,.rm-o{position:relative}
+.rm-o b{display:inline-block;transition:transform .18s ease,color .18s ease}
+.rm-o b.bump{transform:scale(1.3);color:var(--rival)}
+.rm-fall{position:absolute;right:-2px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:2px;pointer-events:none;
+  background:var(--grad);box-shadow:0 0 9px rgba(24,216,189,.7);animation:rmfall .72s linear both}
+.rm-fall.rv{background:var(--rival);box-shadow:0 0 9px var(--rival)}
+.rm-z .rm-fall{right:auto;left:16px}
+@media(max-width:860px){.rm-z .rm-fall{left:12px}}
+.rmini{background:color-mix(in srgb,var(--panel) 98%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+@keyframes rmfall{0%{transform:translateY(-30px) scaleY(1.3);opacity:0;animation-timing-function:cubic-bezier(.55,0,1,.45)}12%{opacity:1}
+  50%{transform:translateY(0);opacity:1;animation-timing-function:ease-out}62%{transform:scale(1.7,.5);opacity:.9}100%{transform:scale(2.6,.2);opacity:0}}
 .rm-o{padding-left:14px;border-left:1px solid var(--line-soft);color:var(--faint);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
 .rm-o b{margin-left:6px;color:var(--fg);font-size:14px;letter-spacing:0;font-variant-numeric:tabular-nums}
 .rm-x{padding-left:14px;border-left:1px solid var(--line-soft);color:var(--faint);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
@@ -461,12 +518,26 @@ html:not(.js) .ov-race,html:not(.js) .rmini{display:none}
 .rtiles{position:absolute;left:6px;right:6px;top:5px;bottom:8px;display:flex;justify-content:flex-end;align-items:center;gap:3px;overflow:hidden}
 .rtiles i{flex:0 0 auto;width:13px;height:13px;border-radius:3px;background:var(--line);border:1px solid var(--line)}
 .rl.zk .rtiles i{background:var(--grad);border-color:transparent;box-shadow:0 0 8px rgba(24,216,189,.4)}
-.rtiles i.pop{animation:rpop .55s cubic-bezier(.34,1.56,.64,1)}
+.rtiles i{position:relative}
+/* Blocks fall from well above the lane, so the lane no longer clips what is above it: the sideways
+   overflow stays clipped (old tiles scroll off the left), the sweep and progress bar keep their own shape. */
+.rtrack{overflow:visible}
+.rtiles{overflow-x:clip;overflow-y:visible}
+.rtrack::after{transform:none;border-radius:inherit;background-size:55% 100%;background-repeat:no-repeat;background-position:-70% 0}
+.rprog{overflow:hidden;border-radius:0 0 8px 8px}
+.rtiles i.pop{animation:rdrop .66s linear both}
+.rtiles i.pop::before{content:"";position:absolute;left:18%;right:18%;bottom:100%;height:46px;border-radius:3px;pointer-events:none;
+  background:linear-gradient(to top,rgba(24,216,189,.55),transparent);animation:rstreak .66s linear both}
+.rl:not(.zk) .rtiles i.pop::before{background:linear-gradient(to top,color-mix(in srgb,var(--rival) 60%,transparent),transparent)}
+@keyframes rdrop{0%{transform:translateY(-78px) scaleY(1.35);opacity:0;filter:brightness(2.4);animation-timing-function:cubic-bezier(.55,0,1,.45)}
+  12%{opacity:1}60%{transform:translateY(0) scaleY(1.15);animation-timing-function:ease-out}
+  72%{transform:translateY(1px) scale(1.3,.66);filter:brightness(2)}86%{transform:translateY(-2px) scale(.94,1.08)}100%{transform:none;opacity:1;filter:none}}
+@keyframes rstreak{0%{opacity:0}18%{opacity:1}60%{opacity:.9}72%,100%{opacity:0}}
 @keyframes rpop{0%{transform:scale(.1) translateY(6px);opacity:0;filter:brightness(2.4)}55%{transform:scale(1.3);opacity:1;filter:brightness(1.9)}100%{transform:none;opacity:1;filter:none}}
 .rtrack::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transform:translateX(-100%);
   background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--mint) 30%,transparent) 60%,transparent)}
 .rtrack.flash::after{animation:rsweep .75s cubic-bezier(.22,1,.36,1)}
-@keyframes rsweep{0%{transform:translateX(-100%);opacity:1}100%{transform:translateX(100%);opacity:0}}
+@keyframes rsweep{0%{background-position:-70% 0;opacity:1}100%{background-position:170% 0;opacity:0}}
 .rprog{position:absolute;left:0;right:0;bottom:0;height:3px}
 .rprog i{display:block;height:100%;width:0;background:var(--rival);opacity:.85;box-shadow:0 0 6px color-mix(in srgb,var(--rival) 60%,transparent)}
 .rl.zk .rprog i{background:var(--mint);opacity:1;box-shadow:0 0 6px var(--mint)}
@@ -547,7 +618,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
 /* rivals (Zcash, Monero) in red */
-:root{--rival:#e5484d}
+:root{--rival:#b8262f}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--rival:#ff5c63}}
 :root[data-theme="dark"]{--rival:#ff5c63}
 .rl:not(.zk) .rtrack{border-color:color-mix(in srgb,var(--rival) 35%,transparent);background:color-mix(in srgb,var(--rival) 7%,var(--panel-2))}
@@ -655,6 +726,535 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
   html.rf3 .rail-foot{gap:5px;padding-top:8px}
   html.rf3 .rail-foot a{min-height:30px;font-size:12.5px}
 }
+
+/* UI review 2026-11-10 */
+/* Clash Display draws a near-zero space: words ran together ("Revealnothing", "3ZKas blocks.Zcash") */
+.vhead h2,.ov-copy h2,.race-say,.bx-detail h3,.mf-brand,.rail-top h1{word-spacing:.12em}
+
+/* the redacted Amount/From/To line wraps per pair, never leaving a lone label */
+.redact .rp{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
+/* phone: the floating language button steps aside while reading (scrolling down) */
+.langfab.show.away{opacity:0;transform:translateY(14px) scale(.9);pointer-events:none}
+@media(max-width:860px){
+  /* phone header: the 42px language/theme buttons overflowed the bar and were clipped */
+  .rail-top{display:flex;align-items:center;min-height:42px}.rt-tools{top:0}
+}
+
+/* ===== Layout v2, step 1 (2026-11-10): one grid, one type scale, one spacing scale ===== */
+:root{--s1:8px;--s2:12px;--s3:16px;--s4:24px;--s5:32px;--s6:48px;--s7:64px;--maxw:1200px;--rad:16px;--faint:#718a80}
+:root[data-theme="light"]{--faint:#53675f}
+/* grid: every section sits on the same centred 1200px column; on huge screens the
+   extra width becomes margin instead of stretching tables and leaving half-empty rows */
+.view{padding:56px max(clamp(20px,3.2vw,46px),calc((100% - var(--maxw)) / 2))}
+.view:first-child{padding-top:var(--s4)}
+/* rhythm: heading block -> content is always 32px, block -> block always 24px */
+.vhead{margin-bottom:0}
+.view > * + *{margin-top:var(--s4) !important;margin-bottom:0 !important}
+.view > .vhead + *{margin-top:var(--s5) !important}
+/* type scale 12 / 14 / 16 / 18 / 22 / 28 / 40 */
+.vhead h2{font-size:clamp(28px,2.9vw,40px);line-height:1.06}
+.vhead p{font-size:clamp(15px,1.25vw,17px)}
+.pt h3,.fcard h3{font:700 18px/1.3 var(--sans);letter-spacing:-.01em;margin:0}
+.prim h3{font:700 16px/1.3 var(--sans)}
+.pt p,.prim p,.fcard p,.oi-c,.note p,.step .tx{font-size:14px;line-height:1.6}
+.eyebrow,.fig-h .t,.oi-h,.pt .ix,.prim .ix,.fcard .tag,.sline .r small,.leglist .ct,.vlink{font-size:12px}
+.note h4{font-size:13px}
+/* one card language: 24px padding, 16px corners */
+.card,.oi,.fcard{padding:20px;border-radius:var(--rad)}
+.pts,.prims{border-radius:var(--rad)}
+.pt{padding:20px 22px}.prim{padding:18px 20px}
+.prim h3{margin-top:var(--s1)}.prim p{margin-top:6px}
+.note{padding:var(--s3) 20px;border-radius:0 12px 12px 0}
+.prims{margin-bottom:0}
+/* links that were 14px tall get a real hit area */
+.vlink{padding:10px 0;margin-top:4px}
+@media(max-width:860px){
+  .view{padding:32px 16px}
+  .view:first-child{padding-top:var(--s3)}
+  .card,.oi,.fcard,.pt,.prim{padding:16px 18px}
+  .vhead h2{font-size:28px}
+}
+
+/* ===== Type system v2 (2026-11-10): ~10 text roles instead of 67 styles ===== */
+:root{--body:#a6bab2;--lead:#bfd0c9}
+:root[data-theme="light"]{--body:#33493f;--lead:#22362d}
+/* reading text is the content: brighter and one size, not dim 12-14px grey */
+.vhead p,.ov-copy p{color:var(--lead);font-size:clamp(16px,1.3vw,18px);line-height:1.6}
+.pt p,.prim p,.fcard p,.oi-c,.note p,.step .tx,.bx-detail p,.bp-hero .c,.sline .l,.bx-card span,.leglist .co,.hleg .it{color:var(--body)}
+.pt p,.prim p,.fcard p,.oi-c,.note p,.step .tx,.bx-detail p{font-size:15px;line-height:1.6}
+.bx-card span{font-size:14px;line-height:1.5}
+/* the body face ships 400/500/600 only: 700/750 silently rendered as 600, so say 600 */
+b,strong,.pt h3,.prim h3,.fcard h3,.btn,.note h4,.bx-card b{font-weight:600}
+.pt p b,.prim p b,.fcard p b,.oi-c b,.note p b,.step .tx b{color:var(--fg)}
+/* labels: readable small caps in the text face; monospace stays for numbers, hex and code */
+.eyebrow,.fig-h .t,.oi-h,.bp-stat .c,.works h4,.cx-h,.bx-detail h5,.scmp-h,table.cmp thead th,table.cmp tbody th,.fcard .tag,.feed-h,.rail-foot .rf-h,.nav .lab,.rail-top .born,.note h4{
+  font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.07em}
+.note h4{text-transform:none;letter-spacing:0;font-size:15px;color:var(--fg)}
+.vlink{font-family:var(--sans);font-size:14px;letter-spacing:0}
+.rail-top .born{letter-spacing:.03em;white-space:nowrap}
+/* the arrow is not in General Sans (fell back to DejaVu) */
+.fcard h3 .arr{font-family:var(--mono);font-weight:400}
+/* first screen: one primary action, one secondary, the rest are quiet links */
+.ov-copy .actions .btn:nth-child(n+3){border-color:transparent;background:none;box-shadow:none;padding:0 10px;min-height:40px;color:var(--muted);font-weight:500}
+.ov-copy .actions .btn:nth-child(n+3):hover{color:var(--mint);background:none;transform:none}
+.ov-copy .actions .btn:nth-child(n+3) svg{opacity:.7}
+.redact{opacity:.55}
+.snowq{opacity:.85}
+/* the network animation stays, but never behind the words */
+.ov-scrim{background:linear-gradient(100deg,var(--panel) 34%,color-mix(in srgb,var(--panel) 80%,transparent) 54%,transparent 86%),linear-gradient(0deg,color-mix(in srgb,var(--panel) 80%,transparent),transparent 52%)}
+/* the race pill no longer sits on top of left-aligned section headings */
+/* race card: back to the original floating bar (owner) */
+@media(max-width:860px){.pt p,.prim p,.fcard p,.oi-c,.note p,.step .tx,.bx-detail p{font-size:15px}}
+/* sentences are read, not parsed: no monospace for them */
+.decline{font:500 16px/1.5 var(--sans);letter-spacing:0;color:var(--mint)}
+.em-foot .it{font:500 14px var(--sans);color:var(--body)}
+/* hero copy column wide enough that the intro reads in 3-4 lines, not 5 */
+.ov-copy{max-width:560px}.ov-copy p{max-width:34em}
+/* the three privacy figures share one baseline for their captions */
+.bigproof{align-items:end}
+
+
+/* ===== Live stats strip + hero halves (2026-11-10) ===== */
+.ov-hero{flex-wrap:wrap}
+.ov-copy{flex:0 1 560px}
+.speedcmp.ov-race{flex:1 1 380px;max-width:520px;margin:28px 28px 28px auto}
+.ov-stats{flex:1 1 100%;position:relative;z-index:2;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+  border-top:1px solid var(--line-soft);background:color-mix(in srgb,var(--panel) 88%,transparent)}
+.ov-stats .st{padding:16px 22px;border-left:1px solid var(--line-soft);display:flex;flex-direction:column;gap:6px;min-width:0}
+.ov-stats .st:first-child{border-left:0}
+.ov-stats .k{font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ov-stats b{font:600 20px/1.1 var(--mono);color:var(--fg);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ov-stats b small{font:500 13px var(--sans);color:var(--mint);margin-left:6px}
+/* buttons on one row, the two quiet links always on their own row below */
+.ov-copy .actions::after{content:"";flex-basis:100%;order:2;height:0}
+.ov-copy .actions .btn:nth-child(n+3){order:3}
+.ov-copy .actions{row-gap:6px}
+/* when the race cannot sit beside the copy, it takes the full width under it (no half-empty row) */
+@media(max-width:1340px){.ov-copy{flex:1 1 100%;max-width:none}.ov-copy p{max-width:40em}.speedcmp.ov-race{flex:1 1 100%;max-width:none;margin:0 28px 28px}}
+@media(max-width:860px){
+  .ov-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ov-stats .st{padding:14px 16px;border-left:0;border-top:1px solid var(--line-soft)}
+  .ov-stats .st:nth-child(odd){border-right:1px solid var(--line-soft)}
+  .ov-stats .st:last-child{grid-column:1 / -1;border-right:0}
+  .ov-stats .st:nth-child(-n+2){border-top:0}
+  .ov-stats b{font-size:18px}
+}
+
+/* ===== Two-column sections on wide screens (2026-11-10): heading left, live proof right ===== */
+@media(min-width:1180px){
+  #view-privacy,#view-supply,#view-speed,#view-mining,#view-build{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:start}
+  #view-privacy > *,#view-supply > *,#view-speed > *,#view-mining > *,#view-build > *{grid-column:1 / -1}
+  #view-privacy > .vhead,#view-supply > .vhead,#view-speed > .vhead,#view-mining > .vhead,#view-build > .vhead{grid-column:1;grid-row:1;align-self:center}
+
+  /* privacy: the 100% proof beside the claim */
+  #view-privacy > .bigproof{grid-column:2;grid-row:1;margin-top:0 !important;align-self:center;grid-template-columns:1fr 1fr;row-gap:22px}
+  #view-privacy > .bigproof .bp-hero{grid-column:1 / -1}
+
+  /* supply + speed: the figure beside the heading, the key numbers under the heading */
+  #view-supply > .cols,#view-speed > .cols{display:contents}
+  #view-supply > .cols > .card{grid-column:2;grid-row:1 / span 2;align-self:start}
+  #view-supply > .cols > .srow{grid-column:1;grid-row:2;margin-top:var(--s5)}
+  #view-speed > .cols > .srow{grid-column:1;grid-row:2;margin-top:var(--s5)}
+  #view-speed > .cols > div:not(.srow){grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;gap:var(--s4)}
+  #view-speed > .cols > div:not(.srow) .card{margin:0}
+
+  /* mining: the world map beside the heading; nodes and hashrate side by side below */
+  #view-mining > .cols{display:contents}
+  #view-mining > .cols > .map-wrap{grid-column:2;grid-row:1;margin:0}
+  #view-mining > .cols > div:not(.map-wrap){grid-column:1 / -1;grid-row:2;margin-top:var(--s5);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:start}
+  #view-mining > .cols > div:not(.map-wrap) > :nth-child(1){grid-column:1;grid-row:1}
+  #view-mining > .cols > div:not(.map-wrap) > :nth-child(2){grid-column:1;grid-row:2 / span 3}
+  #view-mining > .cols > div:not(.map-wrap) > :nth-child(3){grid-column:2;grid-row:1;margin-top:0}
+  #view-mining > .cols > div:not(.map-wrap) > :nth-child(4){grid-column:2;grid-row:2}
+  #view-mining > .cols > div:not(.map-wrap) > :nth-child(5){grid-column:2;grid-row:3}
+
+  /* build: the six primitives beside the pitch */
+  #view-build > .prims{grid-column:2;grid-row:1;margin-top:0 !important;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.hleg{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.hleg .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(min-width:1180px){#view-mining > .cols > div:not(.map-wrap) > :nth-child(3){margin-top:0 !important}}
+#emission text,#histo text{font-size:12px}
+
+/* ===== Compare: on phone one rival at a time, as a real 3-column table (was 7 tall cards) ===== */
+.cmp-sw{display:none}
+@media(max-width:860px){
+  .cmp-sw{display:flex;align-items:center;gap:6px;margin:0 0 12px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel);width:max-content;max-width:100%}
+  .cmp-sw span{font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);padding:0 8px 0 10px;white-space:nowrap}
+  .cmp-sw button{min-height:36px;padding:0 13px;border-radius:999px;border:0;background:none;color:var(--muted);font:600 14px var(--sans);cursor:pointer;white-space:nowrap}
+  .cmp-sw button[aria-pressed="true"]{background:var(--mint);color:var(--btn-ink)}
+  table.cmp.sw{display:table;width:100%;min-width:0;table-layout:fixed;border-collapse:collapse}
+  table.cmp.sw thead{display:table-header-group}
+  table.cmp.sw tbody{display:table-row-group}
+  table.cmp.sw tbody tr,table.cmp.sw .zk{display:table-row;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+  table.cmp.sw th,table.cmp.sw td{display:table-cell;order:0;margin:0;padding:12px 10px;border:0;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top;font:400 14px/1.4 var(--sans);color:var(--body)}
+  table.cmp.sw td::before{content:none}
+  table.cmp.sw thead th{font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);padding:10px}
+  table.cmp.sw thead th.zkh{color:var(--mint)}
+  table.cmp.sw tbody th{font:600 13px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted);width:32%}
+  table.cmp.sw td.yes{border:0;border-bottom:1px solid var(--line-soft);border-radius:0;background:var(--mint-soft);color:var(--fg);font-weight:600}
+  table.cmp.sw td.no{color:var(--faint)}
+  table.cmp.sw tr:last-child th,table.cmp.sw tr:last-child td{border-bottom:0}
+  table.cmp.sw[data-r="3"] :is(th,td):is(:nth-child(4),:nth-child(5)),
+  table.cmp.sw[data-r="4"] :is(th,td):is(:nth-child(3),:nth-child(5)),
+  table.cmp.sw[data-r="5"] :is(th,td):is(:nth-child(3),:nth-child(4)){display:none}
+  .tbl-scroll:has(table.cmp.sw){overflow:visible;border:1px solid var(--line);border-radius:var(--rad);background:var(--panel)}
+}
+
+/* ===== Get ZKAS cards: compact rows on phone ===== */
+@media(max-width:860px){
+  .funnel{grid-template-columns:1fr;gap:10px}
+  .fcard{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px;row-gap:4px;padding:16px 18px}
+  .fcard .ic{grid-row:1 / span 3;margin:2px 0 0}
+  .fcard h3,.fcard p,.fcard .tag{grid-column:2}
+  .fcard .tag{padding-top:6px}
+}
+/* ===== Footer on every screen ===== */
+.mfoot{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,3fr);column-gap:48px;row-gap:20px;align-items:start;
+  padding:48px max(clamp(20px,3.2vw,46px),calc((100% - var(--maxw)) / 2)) 40px;border-top:1px solid var(--line-soft)}
+.mfoot .mf-brand{font:600 26px/1 var(--display);letter-spacing:-.01em;grid-column:1}
+.mfoot .mf-tag{grid-column:1;font-size:14px;color:var(--body)}
+.mf-links{grid-column:2;grid-row:1 / span 3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.mf-links h4{font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin:0 0 10px}
+.mf-links a{display:block;padding:6px 0;font:500 15px var(--sans);color:var(--body)}
+.mf-links a:hover{color:var(--mint)}
+.mfoot .mf-soc{grid-column:1;display:flex;flex-wrap:wrap;gap:8px;margin:0;width:auto}
+.mfoot .mf-soc a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font:600 14px var(--sans);color:var(--fg)}
+/* desktop sidebar keeps its Community buttons (owner: socials stay where they were) */
+@media(max-width:860px){
+  .mfoot{grid-template-columns:1fr;text-align:left;justify-items:stretch;padding:36px 16px calc(96px + env(safe-area-inset-bottom,0px));margin:0}
+  .mf-links{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}
+  .mf-links > div:last-child{grid-column:1 / -1}
+  .mfoot .mf-soc{display:grid;grid-template-columns:1fr 1fr}
+  .mfoot .mf-soc a{justify-content:center;min-height:46px}
+}
+/* ===== Phone: the race bar steps aside while scrolling down ===== */
+@media(max-width:860px){.rmini.show.away{transform:translateY(-170%)}}
+
+
+/* compare switch fits a 360px phone: the table header already says ZKAS, so the label goes */
+@media(max-width:430px){.cmp-sw span{display:none}.cmp-sw{width:100%}.cmp-sw button{flex:1 1 0;padding:0 8px}}
+/* footer lives inside the last section, which already has the page padding */
+@media(min-width:861px){.view .mfoot{padding-left:0;padding-right:0;margin-top:var(--s6) !important}
+  .mfoot .mf-soc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.mfoot .mf-soc a{justify-content:center}}
+/* phone: long card lists become one swipeable row (with a visible edge) instead of a tall stack */
+@media(max-width:860px){
+  .prims,#view-privacy > .pts{display:grid;grid-auto-flow:column;grid-auto-columns:82%;grid-template-columns:none;gap:10px;
+    overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:none;border:0;border-radius:0;padding:0 16px 4px;margin-left:-16px !important;margin-right:-16px;scroll-padding-left:16px}
+  .prims::-webkit-scrollbar,#view-privacy > .pts::-webkit-scrollbar{display:none}
+  .prims > .prim,#view-privacy > .pts > .pt{scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--rad);background:var(--panel)}
+  #nodeLegend .row:nth-child(n+6){display:none}
+}
+
+/* ===== Space + first screen (2026-11-11) ===== */
+:root{--maxw:1320px;--gut:clamp(24px,3vw,56px)}
+/* a narrower sidebar; the content starts beside it instead of floating centred */
+@media(min-width:861px){.console{grid-template-columns:clamp(212px,15.5vw,240px) 1fr}.rail{padding:18px 14px 14px}}
+.view{padding-left:var(--gut);padding-right:max(var(--gut),calc(100% - var(--maxw) - var(--gut)))}
+@media(min-width:861px){.view .mfoot{padding-left:0;padding-right:0}}
+.nav .tab{font-size:14px}
+/* narrower sidebar header: tagline and launch date fit without clipping */
+@media(min-width:861px){.rail-top p{font-size:12.5px;line-height:1.4;padding-right:4px}.rail-top .born{white-space:normal;font-size:11px;letter-spacing:.05em;line-height:1.4}}
+/* small phones: button labels never break inside a button */
+@media(max-width:860px){.ov-copy .actions .btn{white-space:nowrap;font-size:15px}
+  .ov-copy .actions .btn:nth-child(n+3){font-size:14px}}
+@media(max-width:400px){.ov-copy .actions .btn svg{display:none}.ov-copy .actions .btn:nth-child(n+3) svg{display:inline-block}.ov-copy .actions{gap:8px}}
+/* first screen: the promise is the biggest, clearest thing on the page */
+.ov-copy h2{font-size:clamp(38px,4.3vw,66px);line-height:1.02}
+.ov-copy p{font-size:clamp(17px,1.45vw,20px);line-height:1.55;max-width:30em;color:var(--lead)}
+.ov-copy{padding:clamp(28px,3.4vw,56px)}
+@media(max-width:860px){
+  .view{padding-left:16px;padding-right:16px}
+  .ov-copy h2{font-size:clamp(34px,10vw,44px)}
+  .ov-copy{padding:24px 20px}
+  /* two equal main buttons side by side, the quiet links on one row */
+  .ov-copy .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ov-copy .actions::after{display:none}
+  .ov-copy .actions .btn{justify-content:center;padding:0 10px}
+  .ov-copy .actions .btn:nth-child(n+3){justify-content:flex-start;padding:0 4px}
+}
+
+/* ===== Text that survives every language (2026-11-11) =====
+   Translations run 20-60% longer than English (de, ru, fil) or have no spaces (ja, zh, th).
+   Nothing may be forced onto one line, and no text box may grow wider than its parent. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.views,.view,.ov-hero,.ov-copy,.vhead,.card,.pt,.prim,.fcard,.oi,.note,.ov-stats .st{min-width:0}
+.ov-copy{max-width:100%}
+.ov-copy h2,.vhead h2{text-wrap:balance;overflow-wrap:break-word;hyphens:manual}
+.ov-copy p,.vhead p,.pt p,.fcard p,.oi-c,.note p,.step .tx{overflow-wrap:break-word;hyphens:auto;text-wrap:pretty}
+/* live-number labels wrap to a second line instead of being cut off */
+.ov-stats .k{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:860px){.ov-stats .k{letter-spacing:.03em;font-size:11.5px}}
+.ov-stats .st{justify-content:space-between}
+@media(max-width:860px){
+  /* hero actions: side by side when the labels fit, stacked when they do not; links wrap */
+  .ov-copy .actions{display:flex;flex-wrap:wrap;gap:10px}
+  .ov-copy .actions .btn:nth-child(-n+2){flex:1 1 150px;justify-content:center;white-space:normal;text-align:center;line-height:1.25;padding:10px 14px}
+  .ov-copy .actions .btn:nth-child(n+3){flex:0 1 auto;white-space:normal;text-align:start;line-height:1.3;min-height:40px}
+  .ov-copy .actions::after{display:block}
+}
+
+/* ===== Homepage v2 (2026-11-28): live payment line, follow the money, the wallet, the mining figure ===== */
+/* English has no long compounds: no automatic hyphens ("hid-den", "cryptocur-rency") */
+html[lang=en] .ov-copy p,html[lang=en] .vhead p,html[lang=en] .snowq p,html[lang=en] .pt p,html[lang=en] .fcard p,html[lang=en] .note p,html[lang=en] .step .tx,html[lang=en] .oi-c{hyphens:manual}
+
+/* hero: the latest real payment, and one line of proof under the numbers */
+.livepay{display:flex;align-items:center;gap:10px;margin-top:12px;font:500 14px/1.4 var(--sans);color:var(--body)}
+.livepay i{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:var(--mint);animation:lpdot 2s ease-out infinite}
+@keyframes lpdot{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--mint) 55%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.livepay a{color:inherit;transition:color .6s}
+.livepay a:hover,.livepay.new a{color:var(--mint)}
+.ov-life{flex:1 1 100%;position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:4px 26px;padding:12px 22px;border-top:1px solid var(--line-soft);
+  background:color-mix(in srgb,var(--panel) 88%,transparent);font:500 14px/1.5 var(--sans)}
+.ov-life a{color:var(--body);padding:4px 0}
+.ov-life a:hover{color:var(--mint)}
+.ov-life a::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--mint);margin-inline-end:9px;vertical-align:middle;position:relative;top:-1px}
+@media(max-width:860px){.ov-life{padding:12px 16px;flex-direction:column;gap:0}}
+
+/* privacy: try to follow the money */
+.ftm{border:1px solid var(--line);border-radius:var(--rad);background:var(--panel);padding:24px;min-width:0}
+.ftm-h{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;row-gap:6px;align-items:center}
+.ftm-h h3{font:600 22px/1.2 var(--display);letter-spacing:-.01em;word-spacing:.12em;grid-column:1}
+.ftm-h p{margin:0;grid-column:1;color:var(--lead);font-size:16px;line-height:1.5}
+.ftm-act{grid-column:2;grid-row:1 / span 2;display:flex;flex-wrap:wrap;gap:10px}
+.ftm-act .btn{white-space:normal;text-align:center;line-height:1.25;padding:10px 19px}
+.ftm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.ftm-p{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:16px 18px;min-width:0;display:flex;flex-direction:column;transition:border-color .5s,background .5s}
+.ftm-p .oi-h{margin-bottom:10px}
+.ftm-p.zk{border-color:var(--mint-line)}
+.ftm-p.zk .oi-h{color:var(--mint)}
+.ftm.run .ftm-p.pub{border-color:color-mix(in srgb,var(--rival) 55%,transparent);background:color-mix(in srgb,var(--rival) 5%,var(--bg))}
+.ftm.run .ftm-p.pub .oi-h{color:var(--rival)}
+.ftm-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px solid var(--line-soft);min-width:0}
+.ftm-row .l{color:var(--body);font-size:15px;line-height:1.4;min-width:0;overflow-wrap:break-word}
+.ftm-row .r{font:600 15px/1.4 var(--mono);font-variant-numeric:tabular-nums;color:var(--fg);text-align:end;flex:0 0 auto;max-width:60%}
+.ftm-row.me .l{color:var(--fg);font-weight:600}
+.ftm-more .ftm-row{opacity:.28;transition:opacity .35s}
+.ftm-more .ftm-row .r{min-width:9ch;color:var(--faint)}
+.ftm-more .ftm-row .r:empty::before{content:"?";color:var(--faint)}
+.ftm-more .ftm-row.on{opacity:1}
+.ftm-p.pub .ftm-row.on .r{color:var(--rival)}
+.ftm-p.zk .ftm-row.on .r{color:color-mix(in srgb,var(--mint) 70%,var(--muted));letter-spacing:.06em}
+.ftm-out{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--body);min-height:3em}
+.ftm-out b{color:var(--fg)}
+.ftm-p.pub .ftm-out.b b{color:var(--rival)}
+.ftm-p.zk .ftm-out.b b{color:var(--mint)}
+@media(max-width:860px){
+  .ftm{padding:18px 16px}
+  .ftm-h{grid-template-columns:minmax(0,1fr)}
+  .ftm-act{grid-column:1;grid-row:auto;margin-top:10px}
+  .ftm-act .btn{flex:1 1 auto;justify-content:center}
+  .ftm-grid{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:16px}
+  .ftm-out{min-height:0}
+}
+.pts.pts3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:980px){.pts.pts3{grid-template-columns:1fr}}
+.pts .pt.wide{grid-column:1 / -1}
+
+/* the wallet */
+.wl-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.wl-list li{position:relative;padding-inline-start:28px;font-size:16px;line-height:1.5;color:var(--lead)}
+.wl-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.42em;width:14px;height:8px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg) scale(.8)}
+.wl-act .btn{white-space:normal;text-align:center;line-height:1.25;padding:10px 19px}
+.wl-shots{position:relative;display:flex;justify-content:center;align-items:flex-start;min-width:0;padding:6px 0}
+.wl-cap{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:12px;color:var(--faint);line-height:1.4}
+.wl-shots img{display:block;width:min(34%,165px);height:auto;border-radius:26px;border:1px solid var(--line);background:#050807;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px color-mix(in srgb,var(--panel-2) 80%,transparent)}
+.wl-shots .s1{position:relative;z-index:1;margin-inline-start:-7%;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px color-mix(in srgb,var(--panel-2) 80%,transparent),0 0 60px color-mix(in srgb,var(--mint) 14%,transparent)}
+.wl-shots .s2{margin-top:30px;opacity:.72}
+@media(min-width:1180px){
+  #view-wallet{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:start}
+  #view-wallet > *{grid-column:1}
+  #view-wallet > .wl-shots{grid-column:2;grid-row:1 / span 4;align-self:center;margin-top:0 !important}
+}
+
+/* mining: what the same machine earns */
+.earn{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;row-gap:20px;align-items:center;border:1px solid var(--mint-line);border-radius:var(--rad);padding:24px;
+  background:radial-gradient(120% 160% at 0% 0%,color-mix(in srgb,var(--mint) 10%,transparent),transparent 58%),var(--panel)}
+.earn-n .n{font:700 clamp(52px,7vw,88px)/.9 var(--display);letter-spacing:-.03em}
+.earn-n .c{margin:12px 0 0;color:var(--lead);font-size:16px;line-height:1.5;max-width:26ch}
+.earn-c{min-width:0;display:flex;flex-direction:column;gap:14px}
+.earn-l{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+.earn-l b{font:600 18px var(--mono);letter-spacing:0;text-transform:none;color:var(--fg)}
+.earn input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+.earn input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--mint) var(--p,46%),var(--line) var(--p,46%))}
+.earn input[type=range]::-moz-range-track{height:6px;border-radius:6px;background:var(--line)}
+.earn input[type=range]::-moz-range-progress{height:6px;border-radius:6px;background:var(--mint)}
+.earn input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:var(--mint);border:4px solid var(--panel);box-shadow:0 0 0 1px var(--mint-line),0 0 16px color-mix(in srgb,var(--mint) 45%,transparent)}
+.earn input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--mint);border:4px solid var(--panel);box-shadow:0 0 0 1px var(--mint-line)}
+.earn-o{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line-soft)}
+.earn-o .k{font:600 12px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+.earn-o b{font:600 17px/1.4 var(--mono);color:var(--fg);font-variant-numeric:tabular-nums;text-align:end}
+@media(max-width:860px){.earn{grid-template-columns:minmax(0,1fr);padding:18px 16px}.earn-n .c{max-width:none}.earn-o b{font-size:15px}}
+@media(min-width:1180px){#view-wallet > .vhead{align-self:end}}
+html.rtl .ftm-row .r,html.rtl .earn-o b,html.rtl .earn-l b{direction:ltr}
+@media(prefers-reduced-motion:reduce){.livepay i{animation:none}}
+.ftm-act .btn[hidden]{display:none}
+@media(min-width:1180px){#view-mining > .earn{grid-row:2}#view-mining > .cols > div:not(.map-wrap){grid-row:3}}
+
+/* ===== v2.1: privacy proof panel ===== */
+.pv{border:1px solid var(--line);border-radius:var(--rad);min-width:0;overflow:hidden;
+  background:radial-gradient(120% 130% at 100% 0%,color-mix(in srgb,var(--mint) 10%,transparent),transparent 55%),var(--panel)}
+.pv-s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;padding:24px;align-items:end}
+.pv-a{grid-column:1 / -1}
+.pv-a .n{font:700 clamp(64px,8vw,104px)/.86 var(--display);letter-spacing:-.03em}
+.pv-b .n{font:700 clamp(24px,3.2vw,38px)/1 var(--mono);letter-spacing:-.02em;color:var(--fg)}
+.pv-s .c{margin-top:10px;font:500 15px/1.4 var(--sans);color:var(--body)}
+.pv-a .c{font-size:17px;color:var(--lead)}
+.pv-r{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;padding:16px 24px;border-top:1px solid var(--line-soft)}
+.pv-r .oi-h{margin:0}.pv-r .oi-dots{margin:0;display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:4px;max-width:380px}
+.pv-r .oi-dots i{width:auto;height:auto;aspect-ratio:1;border-radius:3px;background:var(--line);display:block}
+.pv-r .oi-dots i.mk{background:var(--amber);box-shadow:0 0 8px color-mix(in srgb,var(--amber) 60%,transparent)}
+.pv-r.on{background:color-mix(in srgb,var(--mint) 5%,transparent)}
+.pv-r.on .oi-h{color:var(--mint)}.pv-r.on .oi-dots i{background:var(--mint)}
+.pv-r .oi-c{font-size:15px;line-height:1.5;color:var(--body)}.pv-r .oi-c b{color:var(--fg)}
+@media(max-width:860px){.pv-s{padding:18px 16px;gap:18px 16px}.pv-r{padding:14px 16px}}
+@media(min-width:1180px){#view-privacy > .pv{grid-column:2;grid-row:1;margin-top:0 !important;align-self:center}}
+
+/* ===== who supports ZKas: an orbit. Two rings turn in opposite directions around the mark; one supporter at a time is in the spotlight ===== */
+.eco{margin-top:var(--s7) !important;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s4)}
+.eco-h h3{font:600 clamp(24px,2.4vw,32px)/1.1 var(--display);letter-spacing:-.02em;word-spacing:.12em;margin-top:12px}
+.eco-h p{margin:10px 0 0;color:var(--lead);font-size:16px;line-height:1.5;max-width:56ch}
+.orb{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto;min-width:0}
+.orb-l,.orb-p{position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.orb-l{border:1px dashed color-mix(in srgb,var(--mint) 26%,transparent)}
+.orb-l.l1{width:39%;height:39%}.orb-l.l2{width:63%;height:63%;border-color:color-mix(in srgb,var(--mint) 20%,transparent)}.orb-l.l3{width:88%;height:88%;border-color:color-mix(in srgb,var(--mint) 14%,transparent)}
+.orb-p{width:88%;height:88%;border:1px solid var(--mint);opacity:0;animation:orbP 4s cubic-bezier(.2,.6,.3,1) infinite}
+.orb-p.p2{animation-delay:2s}
+@keyframes orbP{0%{transform:translate(-50%,-50%) scale(.24);opacity:.55}100%{transform:translate(-50%,-50%) scale(1.12);opacity:0}}
+.orb-core{position:absolute;left:50%;top:50%;width:18%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle,color-mix(in srgb,var(--mint) 22%,var(--panel)),var(--panel) 70%);border:1px solid var(--mint-line);box-shadow:0 0 50px color-mix(in srgb,var(--mint) 30%,transparent)}
+.orb-core img{width:68%;height:68%;display:block;border-radius:50%}
+.orb-ring{position:absolute;inset:0;animation:orbS 90s linear infinite}
+.orb-ring.g2{animation-duration:120s;animation-direction:reverse}.orb-ring.g3{animation-duration:160s}
+@keyframes orbS{to{transform:rotate(360deg)}}
+.orb-t{position:absolute;width:11.6%;aspect-ratio:1;margin:-5.8% 0 0 -5.8%;border-radius:50%;display:block}
+.orb-u{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--panel);border:1px solid var(--line);
+  animation:orbS 90s linear infinite reverse;transition:box-shadow .35s,border-color .35s,scale .35s cubic-bezier(.22,1,.36,1);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.orb-ring.g2 .orb-u{animation-duration:120s;animation-direction:normal}.orb-ring.g3 .orb-u{animation-duration:160s}
+.orb-u img{width:100%;height:100%;display:block;object-fit:cover}
+.orb-u .eco-m,.eco-nf .eco-m{width:100%;height:100%;display:grid;place-items:center}
+.eco-m{display:grid;place-items:center;font:700 clamp(15px,2vw,20px)/1 var(--display);font-style:normal;color:var(--btn-ink);background:var(--grad)}
+.orb-t.on .orb-u,.orb-t:hover .orb-u{scale:1.32;border-color:var(--mint);box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 22%,transparent),0 0 34px color-mix(in srgb,var(--mint) 55%,transparent)}
+.orb-t.on{z-index:2}
+@media(hover:hover) and (pointer:fine){.orb:hover .orb-ring,.orb:hover .orb-u{animation-play-state:paused}}
+/* each ring is a full-size layer: only its logos may take the pointer, or the outer ring would cover the inner ones */
+.orb-ring{pointer-events:none}.orb-t{cursor:pointer;pointer-events:auto}.orb-core{pointer-events:none}
+/* the label that travels with the logo in the spotlight: name and what it is */
+.orb-tip{position:absolute;left:0;top:0;z-index:5;pointer-events:none;display:flex;flex-direction:column;gap:1px;align-items:center;text-align:center;white-space:nowrap;
+  padding:7px 13px;border-radius:11px;background:color-mix(in srgb,var(--panel-2) 94%,transparent);border:1px solid var(--mint-line);box-shadow:0 10px 30px rgba(0,0,0,.45);will-change:transform}
+.orb-tip b{font:600 15px/1.2 var(--sans);color:var(--fg)}
+.orb-tip span{font:500 12.5px/1.2 var(--sans);color:var(--mint)}
+.eco-side{min-width:0;display:flex;flex-direction:column;gap:var(--s3)}
+.eco-now{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border:1px solid var(--mint-line);border-radius:14px;min-height:68px;
+  background:radial-gradient(120% 160% at 0% 0%,color-mix(in srgb,var(--mint) 10%,transparent),transparent 60%),var(--panel);transition:border-color .2s}
+.eco-now:hover{border-color:var(--mint)}
+.eco-nf{width:44px;height:44px;flex:0 0 auto;border-radius:50%;overflow:hidden;display:block}
+.eco-nf img{width:100%;height:100%;display:block;object-fit:cover}
+.eco-nt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+.eco-nt b{font:600 18px/1.2 var(--sans);color:var(--fg)}
+.eco-nt span{font:500 14px/1.3 var(--sans);color:var(--mint)}
+.eco-now i{font:400 18px var(--mono);font-style:normal;color:var(--mint)}
+.eco-list{display:flex;flex-direction:column}
+.eco-g{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);column-gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line-soft)}
+.eco-g:first-child{border-top:0}
+.eco-g > .eco-k{font:600 12px/1.3 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--faint);overflow-wrap:anywhere}
+.eco-gl{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+@media(max-width:480px){.eco-g{grid-template-columns:minmax(0,1fr);row-gap:6px}}
+.eco-chip{display:flex;padding:7px 13px;border:1px solid var(--line);border-radius:12px;background:var(--panel);min-width:0;transition:border-color .2s,background .2s}
+.eco-chip:hover,.eco-chip.on,.eco-chip:focus-visible{border-color:var(--mint-line);background:color-mix(in srgb,var(--mint) 8%,var(--panel))}
+.eco-n{font:600 15px/1.25 var(--sans);color:var(--fg)}
+.eco-k{font:500 12.5px/1.25 var(--sans);color:var(--faint)}
+.eco-chip.on .eco-k,.eco-chip:hover .eco-k{color:var(--mint)}
+.eco-add{margin-top:0}
+@media(min-width:1180px){
+  .eco{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:center}
+  .eco-h{grid-column:1;grid-row:1;align-self:end}.eco-side{grid-column:1;grid-row:2;align-self:start}
+  .orb{grid-column:2;grid-row:1 / span 2;width:min(100%,520px)}
+}
+@media(prefers-reduced-motion:reduce){.orb-ring,.orb-u,.orb-p{animation:none}.orb-p{display:none}}
+
+/* ===== v3: the four facts, compare toggle, questions ===== */
+.four{margin-top:var(--s5);min-width:0}
+.four-h h3{font:600 clamp(24px,2.6vw,36px)/1.08 var(--display);letter-spacing:-.02em;word-spacing:.12em}
+.four-h p{margin:12px 0 0;color:var(--lead);font-size:clamp(16px,1.3vw,18px);line-height:1.55;max-width:62ch}
+.four-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:var(--s4)}
+.four-c{position:relative;display:flex;flex-direction:column;gap:8px;min-width:0;padding:20px;border:1px solid var(--line);border-radius:var(--rad);background:var(--panel);
+  transition:border-color .2s,transform .25s cubic-bezier(.22,1,.36,1),box-shadow .2s}
+.four-c:hover,.four-c:focus-visible{border-color:var(--mint-line);transform:translateY(-3px);box-shadow:var(--glow)}
+.four-c .ix{font:600 12px var(--mono);letter-spacing:.12em;color:var(--mint)}
+.four-c .n{font:700 clamp(30px,3vw,42px)/1 var(--display);letter-spacing:-.02em;color:var(--fg);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;min-height:1em}
+.four-c h4{font:600 18px/1.25 var(--sans);color:var(--fg);margin:2px 0 0}
+.four-c .c{font-size:15px;line-height:1.5;color:var(--body)}
+.four-c::after{content:"↓";position:absolute;top:18px;inset-inline-end:18px;font:400 15px var(--mono);color:var(--faint);transition:color .2s,transform .2s}
+.four-c:hover::after{color:var(--mint);transform:translateY(3px)}
+@media(max-width:1100px){.four-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.four-g{grid-template-columns:minmax(0,1fr);gap:10px}.four-c{padding:16px 18px;gap:6px}.four-c .ix{display:none}.four-c .n{font-size:30px}.four-c h4{hyphens:manual}}
+table.cmp:not(.all) tr.tech{display:none !important}
+.cmp-more{margin-top:var(--s2) !important;display:inline-flex;align-items:center;min-height:44px;padding:0 4px;border:0;background:none;cursor:pointer;font:600 14px var(--sans);color:var(--mint)}
+.cmp-more:hover{text-decoration:underline}
+.cmp-more .b,.cmp-more.on .a{display:none}.cmp-more.on .b{display:inline}
+.faq{border:1px solid var(--line);border-radius:var(--rad);background:var(--panel);overflow:hidden;max-width:920px}
+.faq-i{border-top:1px solid var(--line-soft)}.faq-i:first-child{border-top:0}
+.faq-i summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px 22px;font:600 17px/1.4 var(--sans);color:var(--fg)}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary::after{content:"+";flex:0 0 auto;font:400 22px/1.1 var(--mono);color:var(--mint);transition:transform .2s}
+.faq-i[open] summary::after{transform:rotate(45deg)}
+.faq-i summary:hover{background:var(--mint-soft)}
+.faq-i p{margin:0;padding:0 22px 20px;max-width:70ch;color:var(--lead);font-size:16px;line-height:1.6}
+@media(max-width:860px){.faq-i summary{padding:16px;font-size:16px}.faq-i p{padding:0 16px 16px}}
+
+/* ===== v3.1: plain ledger demo; cleanup ===== */
+.ftm-row .v{font:600 14px/1.4 var(--sans);color:var(--faint);text-align:end;flex:0 0 auto;max-width:60%;display:inline-flex;align-items:center;gap:7px}
+.ftm-row .v::before{content:"";width:10px;height:8px;border-radius:2px;background:currentColor;box-shadow:0 -5px 0 -2px transparent;flex:0 0 auto;
+  -webkit-mask:none;border-top-left-radius:2px}
+.ftm-p.zk .ftm-row.on .v{color:var(--mint)}
+.ftm-p.zk .ftm-more .ftm-row .v{opacity:1}
+.ftm-p.btc .oi-h{color:var(--muted)}
+@media(min-width:1180px){#view-mining > .cols > div:not(.map-wrap) > .card{grid-column:2;grid-row:1 / span 3;margin:0 !important}}
+@media(max-width:1179px){#view-mining > .cols > div:not(.map-wrap) > .card{margin-top:var(--s4)}}
+#view-get > .vhead h2{font-family:var(--display)}
+
+/* ===== 1 Dec: the latest real payment with its fields sealed ===== */
+.sealpay{margin-top:22px;display:inline-flex;flex-direction:column;gap:8px;max-width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:14px;
+  background:color-mix(in srgb,var(--panel) 85%,transparent)}
+.sealpay .livepay{margin:0}
+.sealpay .redact{margin:0;opacity:.8}
+
+/* privacy: the crowd each payment hides in, ZKas next to Zcash (Ironwood), discs drawn to the same scale */
+.pc{padding:22px 24px 24px}
+.pc-h{font:600 clamp(19px,2.1vw,24px)/1.2 var(--display);margin:0 0 16px;text-wrap:balance}
+.pc-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.pc-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;min-width:0}
+.pc-box{width:min(190px,100%);aspect-ratio:1;display:grid;place-items:center;margin-bottom:8px}
+.pc-d{--c:var(--mint);width:100%;aspect-ratio:1;border-radius:50%;border:2px solid var(--c);
+  background:radial-gradient(color-mix(in srgb,var(--c) 75%,transparent) 1.2px,transparent 1.8px) 0 0/11px 11px,
+    radial-gradient(circle at 42% 36%,color-mix(in srgb,var(--c) 32%,transparent),color-mix(in srgb,var(--c) 5%,transparent) 74%);
+  box-shadow:0 0 28px color-mix(in srgb,var(--c) 30%,transparent);transition:width .6s ease}
+.zc .pc-d{--c:#c9962a;width:8%}
+.pc-n{font-weight:600;color:var(--fg)}
+.pc-t{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.zk .pc-t{color:var(--mint);background:var(--mint-soft);border-color:var(--mint-line)}
+.zc .pc-t{color:#b5831c;background:rgba(201,150,42,.10);border-color:rgba(201,150,42,.38)}
+.pc-v{font:600 clamp(20px,2.3vw,28px)/1.1 var(--display)}
+.zk .pc-v{color:var(--mint)} .zc .pc-v{color:#c9962a}
+.pc-day{display:flex;gap:5px;font-size:13px;color:var(--muted)}
+.pc-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.pc-f>div{border:1px solid var(--line);border-radius:14px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0}
+.pc-b{font:600 clamp(22px,2.5vw,30px)/1 var(--display);color:var(--mint)}
+.pc-l{font-size:12.5px;line-height:1.3;color:var(--muted)}
+.pc-z{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px;font-size:12.5px;line-height:1.35;font-weight:600;color:var(--rival,#e5484d)}
+@media (max-width:520px){.pc{padding:18px 16px}.pc-f{gap:6px}.pc-f>div{padding:10px 4px}.pc-l{font-size:11.5px}}
+
+/* wallet: the screenshots sit right of the text at every width, small */
+#view-wallet{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(14px,4vw,56px);align-items:start}
+#view-wallet > *{grid-column:1}
+#view-wallet > .wl-shots{grid-column:2;grid-row:1 / span 4;align-self:center;margin-top:0 !important;padding:0}
+.wl-shots img{width:clamp(92px,13vw,150px);border-radius:18px}
+.wl-shots .s1{margin-inline-start:-30px}
+.wl-shots .s2{margin-top:22px}
+@media (max-width:640px){.wl-shots .s2{display:none}.wl-shots .s1{margin-inline-start:0}.wl-shots img{width:104px;border-radius:14px}}
 </style>
 </head>
 <body>
@@ -667,19 +1267,18 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
       </div>
       <div class="langpop" id="langPop" hidden><button type="button" class="lp" data-l="en" lang="en"><img src="/flags/us.svg" alt="" width="20" height="15" loading="lazy"><span>English</span></button><button type="button" class="lp" data-l="es" lang="es"><img src="/flags/es.svg" alt="" width="20" height="15" loading="lazy"><span>Español</span></button><button type="button" class="lp" data-l="pt" lang="pt"><img src="/flags/br.svg" alt="" width="20" height="15" loading="lazy"><span>Português</span></button><button type="button" class="lp" data-l="fr" lang="fr"><img src="/flags/fr.svg" alt="" width="20" height="15" loading="lazy"><span>Français</span></button><button type="button" class="lp" data-l="de" lang="de"><img src="/flags/de.svg" alt="" width="20" height="15" loading="lazy"><span>Deutsch</span></button><button type="button" class="lp" data-l="it" lang="it"><img src="/flags/it.svg" alt="" width="20" height="15" loading="lazy"><span>Italiano</span></button><button type="button" class="lp" data-l="nl" lang="nl"><img src="/flags/nl.svg" alt="" width="20" height="15" loading="lazy"><span>Nederlands</span></button><button type="button" class="lp" data-l="pl" lang="pl"><img src="/flags/pl.svg" alt="" width="20" height="15" loading="lazy"><span>Polski</span></button><button type="button" class="lp" data-l="uk" lang="uk"><img src="/flags/ua.svg" alt="" width="20" height="15" loading="lazy"><span>Українська</span></button><button type="button" class="lp" data-l="ru" lang="ru"><img src="/flags/ru.svg" alt="" width="20" height="15" loading="lazy"><span>Русский</span></button><button type="button" class="lp" data-l="tr" lang="tr"><img src="/flags/tr.svg" alt="" width="20" height="15" loading="lazy"><span>Türkçe</span></button><button type="button" class="lp" data-l="ar" lang="ar"><img src="/flags/sa.svg" alt="" width="20" height="15" loading="lazy"><span>العربية</span></button><button type="button" class="lp" data-l="fa" lang="fa"><img src="/flags/ir.svg" alt="" width="20" height="15" loading="lazy"><span>فارسی</span></button><button type="button" class="lp" data-l="ur" lang="ur"><img src="/flags/pk.svg" alt="" width="20" height="15" loading="lazy"><span>اردو</span></button><button type="button" class="lp" data-l="hi" lang="hi"><img src="/flags/in.svg" alt="" width="20" height="15" loading="lazy"><span>हिन्दी</span></button><button type="button" class="lp" data-l="bn" lang="bn"><img src="/flags/bd.svg" alt="" width="20" height="15" loading="lazy"><span>বাংলা</span></button><button type="button" class="lp" data-l="id" lang="id"><img src="/flags/id.svg" alt="" width="20" height="15" loading="lazy"><span>Bahasa Indonesia</span></button><button type="button" class="lp" data-l="vi" lang="vi"><img src="/flags/vn.svg" alt="" width="20" height="15" loading="lazy"><span>Tiếng Việt</span></button><button type="button" class="lp" data-l="th" lang="th"><img src="/flags/th.svg" alt="" width="20" height="15" loading="lazy"><span>ไทย</span></button><button type="button" class="lp" data-l="zh" lang="zh"><img src="/flags/cn.svg" alt="" width="20" height="15" loading="lazy"><span>简体中文</span></button><button type="button" class="lp" data-l="zh-TW" lang="zh-TW"><img src="/flags/tw.svg" alt="" width="20" height="15" loading="lazy"><span>繁體中文</span></button><button type="button" class="lp" data-l="ja" lang="ja"><img src="/flags/jp.svg" alt="" width="20" height="15" loading="lazy"><span>日本語</span></button><button type="button" class="lp" data-l="ko" lang="ko"><img src="/flags/kr.svg" alt="" width="20" height="15" loading="lazy"><span>한국어</span></button><button type="button" class="lp" data-l="fil" lang="fil"><img src="/flags/ph.svg" alt="" width="20" height="15" loading="lazy"><span>Filipino</span></button></div>
       <h1><span class="grad-text">Z</span>Kas</h1>
-      <p>Private money. One block per second.</p>
       <div class="born">Mainnet · launched 26 Jul 2026</div>
     </div>
     <nav class="nav" role="tablist" aria-label="Sections">
       <span class="lab">Explore</span>
             <button class="tab" role="tab" data-view="overview" aria-selected="true"><span class="ix">00</span>Overview</button>
-      <button class="tab" role="tab" data-view="compare" aria-selected="false"><span class="ix">01</span>Compare</button>
-      <button class="tab" role="tab" data-view="privacy" aria-selected="false"><span class="ix">02</span>Privacy</button>
-      <button class="tab" role="tab" data-view="supply" aria-selected="false"><span class="ix">03</span>Supply &amp; fair launch</button>
-      <button class="tab" role="tab" data-view="speed" aria-selected="false"><span class="ix">04</span>Speed &amp; finality</button>
-      <button class="tab" role="tab" data-view="mining" aria-selected="false"><span class="ix">05</span>Mining &amp; security</button>
-      <button class="tab" role="tab" data-view="build" aria-selected="false"><span class="ix">06</span>Build &amp; accept</button>
-      <button class="tab" role="tab" data-view="get" aria-selected="false"><span class="ix">07</span>Get ZKAS</button>
+      <button class="tab" role="tab" data-view="privacy" aria-selected="false"><span class="ix">01</span>Privacy</button>
+      <button class="tab" role="tab" data-view="compare" aria-selected="false"><span class="ix">02</span>Compare</button>
+      <button class="tab" role="tab" data-view="wallet" aria-selected="false"><span class="ix">03</span>Wallet</button>
+      <button class="tab" role="tab" data-view="supply" aria-selected="false"><span class="ix">04</span>Fair launch</button>
+      <button class="tab" role="tab" data-view="mining" aria-selected="false"><span class="ix">05</span>Mining</button>
+      <button class="tab" role="tab" data-view="get" aria-selected="false"><span class="ix">06</span>Get ZKAS</button>
+      <button class="tab" role="tab" data-view="faq" aria-selected="false"><span class="ix">07</span>Questions</button>
     
     </nav>
     <div class="rail-foot">
@@ -708,16 +1307,15 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
           <canvas id="dag" aria-hidden="true"></canvas>
           <div class="ov-scrim"></div>
           <div class="ov-copy">
-            <span class="eyebrow">Freedom money</span>
-            <h2>Spend freely.<br><span class="grad-text">Reveal nothing.</span></h2>
-            <p>Send money in about a second — the amount, the sender and the recipient hidden by default. No bank, no gatekeeper, no premine. Mined alongside Kaspa.</p>
+                        <h2>Spend freely.<br><span class="grad-text">Reveal nothing.</span></h2>
+            <p>Send money in about a second, with the amount, the sender and the recipient hidden by default.</p>
             <div class="actions">
-              <a class="btn btn-primary" href="https://services.zkas.info/store/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1zM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z"/></svg>Get the wallet</a>
+              <a class="btn btn-primary" href="/wallet"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1zM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z"/></svg>Get the wallet</a>
               <a class="btn btn-ghost" href="/trade"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7h13l-2.3-2.3a1 1 0 0 1 1.4-1.4l4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4L16 9H3a1 1 0 0 1 0-2zm18 10H8l2.3 2.3a1 1 0 0 1-1.4 1.4l-4-4a1 1 0 0 1 0-1.4l4-4a1 1 0 0 1 1.4 1.4L8 15h13a1 1 0 0 1 0 2z"/></svg>Buy ZKAS</a>
               <a class="btn btn-ghost" href="/whitepaper.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h7l5 5v15H6V2zm6 1.4V7.5h4.1L12 3.4z"/></svg>Whitepaper</a>
               <button class="btn btn-ghost" type="button" id="proofOpen"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5l-8-3zm-1 13-3.6-3.6 1.4-1.4L11 12.2l4.1-4.1 1.4 1.4L11 15z"/></svg>No-premine proof</button>
             </div>
-            <div class="redact" aria-hidden="true"><span class="rk">Amount</span><span class="rb">7F3A9C2B1</span><span class="rk">From</span><span class="rb">C41D08E5F</span><span class="rk">To</span><span class="rb">9B2E6A70D</span></div>
+            <div class="sealpay"><div class="livepay" id="livePay" hidden><i></i><a id="livePayA" target="_blank" rel="noopener"></a></div><div class="redact" aria-hidden="true"><span class="rp"><span class="rk">Amount</span><span class="rb">7F3A9C2B1</span></span><span class="rp"><span class="rk">From</span><span class="rb">C41D08E5F</span></span><span class="rp"><span class="rk">To</span><span class="rb">9B2E6A70D</span></span></div></div>
             <blockquote class="snowq"><p>“You have to make the idea that cryptocurrency is private by design.”</p><cite>— Edward Snowden</cite></blockquote>
           </div>
           <div class="speedcmp race ov-race">
@@ -727,188 +1325,229 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
             <div class="rl"><span class="nm">Monero</span><div class="rtrack"><span class="rnext" id="rnM"></span><div class="rtiles" id="rtM"></div><div class="rprog"><i id="rpM"></i></div></div><span class="rc"><b id="rcM">0</b>blocks</span></div>
             <p class="race-say" id="raceSay">&nbsp;</p>
           </div>
+          <div class="ov-stats" aria-label="Live network numbers">
+            <div class="st"><span class="k">Price</span><b data-st="price">—</b></div>
+            <div class="st"><span class="k">Market cap</span><b data-st="mcap">—</b></div>
+            <div class="st"><span class="k">Hashrate</span><b data-st="hash">—</b></div>
+            <div class="st"><span class="k">Share of Kaspa hashrate</span><b data-st="share">—</b></div>
+            <div class="st"><span class="k">Next reward cut</span><b data-st="cut">—</b></div>
+          </div>
+          <div class="ov-life"><a href="/trade">Listed on NonKYC</a><a href="https://explorer.zkas.info/map" target="_blank" rel="noopener" data-v="lifeNodes" hidden></a><a href="/code">Open source</a><a href="/fair-launch/">No premine</a></div>
+        </div>
+        <div class="four" id="four">
+          <div class="four-h"><h3>Private cash that <span class="grad-text">settles in a second.</span></h3>
+            <p>Four things set ZKas apart, and no other coin has all four at once.</p></div>
+          <div class="four-g">
+            <a class="four-c" href="#privacy" data-go="privacy"><span class="ix">01</span><b class="n tnum" data-v="shieldedBig">100%</b><h4>Private by default</h4><span class="c">Every payment hides the amount, the sender and the recipient.</span></a>
+            <div class="four-c"><span class="ix">02</span><b class="n tnum" data-v="btime">1 s</b><h4>A block every second</h4><span class="c">A payment lands in about a second, on a busy day too.</span></div>
+            <a class="four-c" href="#mining" data-go="mining"><span class="ix">03</span><b class="n tnum" data-v="hash">—</b><h4>Secured by Kaspa’s miners</h4><span class="c">The same machines protect both networks, with no extra power.</span></a>
+            <a class="four-c" href="#supply" data-go="supply"><span class="ix">04</span><div class="n">No premine</div><span class="c">Every ZKAS is mined, and the miner keeps the whole reward.</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRIVACY -->
+      <div class="view" id="view-privacy" role="tabpanel">
+        <div class="vhead"><span class="eyebrow">Privacy</span>
+          <h2>Everyone is private. <span class="grad-text">Nobody stands out.</span></h2></div>
+        <div class="pv pc" id="pc">
+          <div class="pc-h">How big is the crowd you hide in?</div>
+          <div class="pc-g">
+            <div class="pc-c zk"><div class="pc-box"><div class="pc-d" id="pcDzk"></div></div>
+              <div class="pc-n">ZKas</div><div class="pc-t">Privacy: mandatory</div>
+              <div class="pc-v tnum" id="pcZk">—</div><div class="pc-day"><div class="tnum" id="pcZkD">—</div><div>a day</div></div></div>
+            <div class="pc-c zc"><div class="pc-box"><div class="pc-d" id="pcDzc"></div></div>
+              <div class="pc-n">Zcash (Ironwood)</div><div class="pc-t">Privacy: optional</div>
+              <div class="pc-v tnum" id="pcZc">—</div><div class="pc-day"><div class="tnum" id="pcZcD">—</div><div>a day</div></div></div>
+          </div>
+          <div class="pc-f">
+            <div><div class="pc-b tnum" id="pcR">—</div><div class="pc-l">bigger crowd</div></div>
+            <div><div class="pc-b tnum" id="pcG">—</div><div class="pc-l">faster growing</div></div>
+            <div><div class="pc-b tnum">100%</div><div class="pc-l">of ZKAS is private</div><div class="pc-z"><div>Zcash:</div><div class="tnum" id="pcS">—</div><div>of ZEC is private</div></div></div>
+          </div>
+        </div>
+        <div class="ftm" id="ftm">
+          <div class="ftm-h"><h3>Try to follow the money.</h3><p>You paid Sam 20 for lunch. On Bitcoin, anyone can now look Sam up.</p>
+            <div class="ftm-act"><button class="btn btn-primary" type="button" id="ftmGo">Look up Sam</button><button class="btn btn-ghost" type="button" id="ftmReset" hidden>Start over</button></div></div>
+          <div class="ftm-grid">
+            <div class="ftm-p pub btc"><div class="oi-h">Bitcoin</div>
+              <div class="ftm-row me"><span class="l">You → Sam</span><span class="r">20.00</span></div>
+              <div class="ftm-more">
+                <div class="ftm-row"><span class="l">Sam’s balance</span><span class="r" data-n="18,402.17"></span></div>
+                <div class="ftm-row"><span class="l">Sam’s salary</span><span class="r" data-n="3,200.00"></span></div>
+                <div class="ftm-row"><span class="l">Sam’s rent</span><span class="r" data-n="1,150.00"></span></div>
+                <div class="ftm-row"><span class="l">What Sam’s coworkers earn</span><span class="r" data-n="2,900 · 3,450 · 5,100"></span></div>
+              </div>
+              <p class="ftm-out a">Every Bitcoin payment is public, forever.</p>
+              <p class="ftm-out b" hidden><b>Exposed.</b> One payment opened Sam’s whole wallet to you.</p>
+            </div>
+            <div class="ftm-p zk"><div class="oi-h">ZKas</div>
+              <div class="ftm-row me"><span class="l">You → Sam</span><span class="r">20.00</span></div>
+              <div class="ftm-more">
+                <div class="ftm-row"><span class="l">Sam’s balance</span><span class="v">hidden</span></div>
+                <div class="ftm-row"><span class="l">Sam’s salary</span><span class="v">hidden</span></div>
+                <div class="ftm-row"><span class="l">Sam’s rent</span><span class="v">hidden</span></div>
+                <div class="ftm-row"><span class="l">What Sam’s coworkers earn</span><span class="v">hidden</span></div>
+              </div>
+              <p class="ftm-out a">Only you and Sam can read this payment.</p>
+              <p class="ftm-out b" hidden><b>Nothing to see.</b> Sam’s address shows nothing, to anyone.</p>
+            </div>
+          </div>
+        </div>
+                <div class="pts pts3">
+          <div class="pt"><span class="ix">01</span><h3>Every payment is sealed</h3><p>Amount, sender and recipient are hidden in <b>every</b> payment. There is no public kind of payment to fall back to.</p></div>
+          <div class="pt"><span class="ix">02</span><h3>Every coin is equal</h3><p>No coin carries a history, so none can be <b>blacklisted, frozen</b> or worth less than another.</p></div>
+          <div class="pt"><span class="ix">03</span><h3>Yours to show</h3><p>Share a <b>view-only key</b> with an accountant or an exchange, or prove one single payment. Nothing else is revealed.</p></div>
         </div>
       </div>
 
       <!-- COMPARE -->
       <div class="view" id="view-compare" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Why settle for less freedom</span>
-          <h2>All four at once — <span class="grad-text">nowhere else.</span></h2>
-          <p>Mandatory privacy, one-second settlement, merged proof-of-work security, and no trusted setup. Other coins pick one or two. ZKas is the only chain that ships all four.</p></div>
+        <div class="vhead"><span class="eyebrow">Compare</span>
+          <h2>Specs you won’t find <span class="grad-text">anywhere else.</span></h2>
+          <p>Private by default, settled in a second, secured by Kaspa’s miners, with no trusted setup. Others offer one or two. ZKas has all four.</p></div>
         <div class="tbl-scroll">
-          <table class="cmp">
-            <thead><tr><th>Property</th><th class="zkh">ZKas</th><th>Monero</th><th>Zcash</th><th>Public PoW</th></tr></thead>
+          <div class="cmp-sw" aria-label="Compare ZKas with"><span>ZKas vs</span><button type="button" data-r="3" aria-pressed="true">Monero</button><button type="button" data-r="4" aria-pressed="false">Zcash</button></div>
+          <table class="cmp all">
+            <thead><tr><th>Property</th><th class="zkh">ZKas</th><th>Monero</th><th>Zcash</th></tr></thead>
             <tbody>
-              <tr class="zk"><th>Privacy</th><td class="yes">Mandatory</td><td>Mandatory</td><td>Optional</td><td class="no">Transparent</td></tr>
-              <tr class="zk"><th>Settlement target</th><td class="yes">~1 second</td><td>~2 minutes</td><td>~75 seconds</td><td>varies</td></tr>
-              <tr class="zk"><th>Consensus</th><td class="yes">GHOSTDAG BlockDAG</td><td>Single chain</td><td>Single chain</td><td>Single chain</td></tr>
-              <tr class="zk"><th>Proof system</th><td class="yes">Orchard · Halo 2</td><td>RingCT</td><td>Groth16 / Halo 2</td><td class="no">—</td></tr>
-              <tr class="zk"><th>Trusted setup</th><td class="yes">None</td><td>None</td><td>Legacy pools had one</td><td>—</td></tr>
-              <tr class="zk"><th>Security source</th><td class="yes">Merge-mined w/ Kaspa</td><td>RandomX</td><td>Equihash</td><td>Standalone</td></tr>
-              <tr class="zk"><th>Public app-data</th><td class="yes">512-byte, authenticated</td><td class="no">None</td><td>Encrypted memo</td><td>varies</td></tr>
+              <tr class="zk"><th>Privacy</th><td class="yes">Mandatory</td><td>Mandatory</td><td>Optional</td></tr>
+              <tr class="zk"><th>Time to settle</th><td class="yes">~1 second</td><td>~2 minutes</td><td>~25 seconds</td></tr>
+              <tr class="zk"><th>Secured by</th><td class="yes">Merge-mined w/ Kaspa</td><td>RandomX</td><td>Equihash</td></tr>
+              <tr class="zk"><th>Trusted setup</th><td class="yes">None</td><td>None</td><td>Legacy pools had one</td></tr>
+              <tr class="zk"><th>Emission</th><td class="yes">Halvings, then a reward forever: security stays paid</td><td>0.6 XMR per block forever</td><td>Halves every 4 years, 21M cap</td></tr>
+              <tr class="zk tech"><th>Consensus</th><td class="yes">GHOSTDAG BlockDAG</td><td>Single chain</td><td>Single chain</td></tr>
+              <tr class="zk tech"><th>Proof system</th><td class="yes">Orchard · Halo 2</td><td>RingCT</td><td>Groth16 / Halo 2</td></tr>
+              <tr class="zk tech"><th>Public app-data</th><td class="yes">512-byte, authenticated</td><td class="no">None</td><td>Encrypted memo</td></tr>
             </tbody>
           </table>
         </div>
-        <div class="note"><h4>No compromise — all four, in one chain</h4><p>Monero can’t touch one-second settlement or carry authenticated app-data. Zcash leaves privacy optional. Public chains have none at all. <b>ZKas is the only one that refuses to trade any of it away.</b></p></div>
+              </div>
+
+      <!-- WALLET -->
+      <div class="view" id="view-wallet" role="tabpanel">
+        <div class="vhead"><span class="eyebrow">Wallet</span>
+          <h2>Your keys stay <span class="grad-text">on your device.</span></h2>
+          <p>The ZKas wallet keeps your keys on your own device. No account, no email, no bank in the middle.</p></div>
+        <ul class="wl-list">
+          <li>Android, Windows, macOS, Linux and the browser</li>
+          <li>25 languages</li>
+          <li>A private note with every payment, and private chat built in</li>
+        </ul>
+        <div class="actions wl-act"><a class="btn btn-primary" href="/wallet">Get the wallet</a><a class="btn btn-ghost" href="https://wallet.zkas.info/" target="_blank" rel="noopener">Open it in your browser</a></div>
+        <div class="wl-shots"><img class="s2" src="/img/app-send.webp?v=2" width="640" height="1302" alt="" loading="lazy" decoding="async"><img class="s1" src="/img/app-home.webp?v=2" width="640" height="1302" alt="ZKas wallet" loading="lazy" decoding="async"></div>
       </div>
 
-      <!-- PRIVACY -->
-      <div class="view" id="view-privacy" role="tabpanel">
-        <div class="vhead"><span class="eyebrow" data-decode>Freedom from surveillance</span>
-          <h2>Privacy only works when <span class="grad-text">nobody can opt out.</span></h2>
-          <p>An opt-in privacy pool starts empty and marks everyone who uses it. A mandatory one starts full and marks nobody — the anonymity set includes every participant from the genesis block.</p></div>
-        <p class="decline" data-decode>Reveal only what you choose — to only who you choose.</p>
-        <div class="optin">
-          <div class="oi"><div class="oi-h">Opt-in privacy</div><div class="oi-dots"><i class="mk"></i><i class="mk"></i><i class="mk"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="oi-c">A small set — and <b>the few who opt in are marked</b> as having something to hide.</div></div>
-          <div class="oi on"><div class="oi-h">Mandatory · ZKas</div><div class="oi-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="oi-c">Everyone, from genesis. <b>Using it marks nobody</b> — the set is the whole chain.</div></div>
-        </div>
-        <div class="bigproof" style="margin:22px 0">
-          <div class="bp-hero"><div class="n grad-text tnum" data-v="shieldedBig" data-decode-num>100%</div><p class="c">of all ZKAS value is <b>shielded right now</b>. Amounts, sender and recipient hidden by construction.</p></div>
-          <div class="bp-stat"><div class="n tnum" data-v="deshielded" data-decode-num>0</div><div class="c">ever de-shielded</div></div>
-          <div class="bp-stat"><div class="n tnum" data-v="notes">—</div><div class="c">shielded notes</div></div>
-        </div>
-        <div class="pts">
-          <div class="pt"><span class="ix">01</span><h3>Every output is an Orchard note</h3><p>Each payment is an <b>Orchard shielded transaction</b> with a Halo 2 proof — <b>no trusted setup</b>, no transparent address to leak to.</p></div>
-          <div class="pt"><span class="ix">02</span><h3>Fungible by default</h3><p>No lineage, so <b>no taint</b>. No coin can be blacklisted, frozen or discounted. Absolute fungibility in base consensus.</p></div>
-          <div class="pt"><span class="ix">03</span><h3>Supply anyone can audit</h3><p>Amounts are hidden, the total isn’t. A <b>public turnstile integer</b>, checkable from any node, proves nothing was minted from thin air.</p></div>
-          <div class="pt"><span class="ix">04</span><h3>Selective disclosure</h3><p>Share a <b>viewing key</b> with exactly one counterparty — an auditor, an exchange — and reveal only what you choose.</p></div>
-        </div>
-      </div>
 
       <!-- SUPPLY -->
       <div class="view" id="view-supply" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Freedom from insiders</span>
+        <div class="vhead"><span class="eyebrow">Fair launch</span>
           <h2>No premine. <span class="grad-text">Mined from block one.</span></h2>
-          <p>No presale, no founder allocation, no airdrop. The block reward halves roughly every three months into a two-step perpetual tail — and the miner keeps the entire block subsidy, forever.</p></div>
+          <p>No presale, no founder allocation, no airdrop. Every ZKAS is mined. The reward halves about every three months, and the miner keeps all of it.</p></div>
         <div class="cols">
           <div class="card"><div class="fig-h"><span class="t">Block reward over time · ZKAS</span><span class="v" data-v="rewardNow">—</span></div>
             <svg id="emission" viewBox="0 0 560 240" aria-label="ZKAS block reward decaying to a 0.6 perpetual tail"></svg></div>
           <div class="srow">
             <div class="sline"><span class="l">Launch reward</span><span class="r">60 ZKAS / block</span></div>
-            <div class="sline"><span class="l">Halving cadence</span><span class="r">~every 3 months</span></div>
-            <div class="sline"><span class="l">Perpetual tail</span><span class="r">6 → 0.6 ZKAS<small>from ~month 10, then month 24</small></span></div>
-            <div class="sline"><span class="l">Miner reward (ZKrise)</span><span class="r" style="color:var(--mint)">100%<small>full subsidy to the miner, forever</small></span></div>
-            <div class="sline"><span class="l">Security budget</span><span class="r">forever<small>perpetual tail — miners paid, no fee cliff</small></span></div>
+            <div class="sline"><span class="l">Reward halves</span><span class="r">~every 3 months</span></div>
+            <div class="sline"><span class="l">Long-term reward</span><span class="r">6 → 0.6 ZKAS<small>from ~month 10, then month 24</small></span></div>
+            <div class="sline"><span class="l">Miner’s share</span><span class="r" style="color:var(--mint)">100%<small>of every block, forever</small></span></div>
             <div class="sline"><span class="l">Circulating today</span><span class="r"><span data-v="circ">—</span></span></div>
           </div>
         </div>
         <div class="pts" style="margin-top:22px">
-          <div class="pt"><span class="ix">PROOF 01</span><h3>Genesis coinbase is unspendable</h3><p>Genesis pays its reward to a one-byte <b>OP_FALSE</b> script — no signature can ever satisfy it. The ledger starts at an effective balance of zero, not an allocation. Readable straight from the coinbase, no viewing key.</p></div>
-          <div class="pt"><span class="ix">PROOF 02</span><h3>Anchored to Bitcoin</h3><p>The genesis coinbase embeds the hash of <b>Bitcoin block 959,713</b> — unknowable before that block was mined. It proves genesis was cut after that moment, ruling out a privately pre-mined, backdated chain.</p><div class="codeline">zkas-mainnet btc#959713</div></div>
+          <div class="pt"><span class="ix">PROOF 01</span><h3>The first block paid nobody</h3><p>The first block sends its reward to a script that nobody can ever unlock (<b>OP_FALSE</b>). The supply starts at zero, with no allocation. Anyone can read it from the block.</p></div>
+          <div class="pt"><span class="ix">PROOF 02</span><h3>Anchored to Bitcoin</h3><p>The first block contains the hash of <b>Bitcoin block 959,713</b>, which nobody could know before it was mined. So ZKas could not have been mined in secret before that moment.</p><div class="codeline">zkas-mainnet btc#959713</div></div>
+          <div class="pt wide"><span class="ix">PROOF 03</span><h3>Hidden amounts, public total</h3><p>Amounts are private, the total supply is not. <b>Any node can check</b> that every ZKAS was mined and none was created from nothing.</p></div>
         </div>
-        <div class="em-foot"><span class="it">No ICO · no IEO · no presale</span><a class="vlink" href="/whitepaper.html#s11" target="_blank" rel="noopener" style="margin-top:0">Full fair-launch proof ↗</a></div>
+        <div class="em-foot"><a class="vlink" href="/whitepaper.html#s11" target="_blank" rel="noopener" style="margin-top:0">Full fair-launch proof ↗</a></div>
       </div>
 
-      <!-- SPEED -->
-      <div class="view" id="view-speed" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Freedom from waiting</span>
-          <h2>A BlockDAG, <span class="grad-text">not a single chain.</span></h2>
-          <p>GHOSTDAG orders parallel blocks instead of discarding them, so shielded payments settle in about a second with no congestion market — and they stay settled.</p></div>
-        <div class="cols">
-          <div class="srow">
-            <div class="sline"><span class="l">Measured block time</span><span class="r"><span data-v="btime">—</span></span></div>
-            <div class="sline"><span class="l">Blocks ordered per second</span><span class="r"><span data-v="bps">—</span></span></div>
-            <div class="sline"><span class="l">Deepest reorg (24h)</span><span class="r"><span data-v="deepest">—</span><small>then it never moves again</small></span></div>
-            <div class="sline"><span class="l">Fee market</span><span class="r">none<small>feerate 1.0 — never priced out</small></span></div>
-            <div class="sline"><span class="l">Proving, on consumer hardware</span><span class="r">~0.8 core·s / note<small>no datacenter required</small></span></div>
-          </div>
-          <div>
-            <div class="card" style="margin-bottom:16px"><div class="fig-h"><span class="t">Live chain pulse · 15 min</span><span class="v" data-v="bps3">—</span></div>
-              <svg id="pulse" viewBox="0 0 520 110" preserveAspectRatio="none" aria-label="Blocks per 15-second bin"></svg></div>
-            <div class="card"><div class="fig-h"><span class="t">Reorg depth · 24h</span><span class="v" data-v="reorgCount">—</span></div>
-              <svg id="histo" viewBox="0 0 520 120" aria-label="Reorg depth distribution"></svg></div>
-          </div>
-        </div>
-      </div>
 
       <!-- MINING -->
       <div class="view" id="view-mining" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Freedom to participate</span>
-          <h2>Merge-mined <span class="grad-text">with Kaspa.</span></h2>
-          <p>ZKas shares Kaspa’s kHeavyHash proof-of-work byte-for-byte — same algorithm, same ASICs, same stratum. One grind secures both chains, so ZKas inherits real hashrate at zero marginal energy, and mining is the fairest way in.</p></div>
+        <div class="vhead"><span class="eyebrow">Mining</span>
+          <h2>Secured by <span class="grad-text">Kaspa’s miners.</span></h2>
+          <p>Kaspa miners earn ZKAS with the same machines, at the same time. No new hardware and no extra power: one piece of work counts on both networks.</p></div>
+        <div class="earn" id="earn" hidden>
+          <div class="earn-n"><div class="n grad-text tnum" data-v="gain">—</div><p class="c">more than mining Kaspa alone, at today’s prices</p></div>
+          <div class="earn-c">
+            <label class="earn-l" for="earnR"><span>Your hashrate</span><b data-v="earnH">—</b></label>
+            <input id="earnR" type="range" min="0" max="300" value="139" step="1">
+            <div class="earn-o"><span class="k">You earn per day</span><b data-v="earnD">—</b></div>
+          </div>
+        </div>
         <div class="cols">
           <div class="map-wrap"><svg id="nodemap" viewBox="0 0 600 220" aria-label="Reachable nodes by country"></svg></div>
           <div>
-            <div class="fig-h"><span class="t">Reachable nodes by country</span><span class="v" data-v="nodesTotal">—</span></div>
+            <div class="fig-h"><span class="t">Nodes by country</span><span class="v" data-v="nodesTotal">—</span></div>
             <div class="leglist" id="nodeLegend"></div>
-            <div class="fig-h" style="margin-top:22px"><span class="t">Hashrate distribution · 1h</span><span class="v" data-v="minerN">—</span></div>
-            <div class="hbar" id="hbar"></div>
-            <div class="hleg" id="hleg"></div>
-          </div>
-        </div>
-        <div class="card" style="margin-top:22px">
+            <div class="card">
           <div class="fig-h"><span class="t">Start mining</span><span class="v"><span data-v="rewardNow2">—</span> / block</span></div>
           <div class="steps">
-            <div class="step"><span class="n">1</span><span class="tx">Use any <b>kHeavyHash</b> miner — the same ASICs and stratum software you already run on Kaspa work unchanged.</span></div>
-            <div class="step"><span class="n">2</span><span class="tx">Point it at a <b>ZKas pool</b>, or merge-mine beside Kaspa so one share of work earns on both chains.</span></div>
-            <div class="step"><span class="n">3</span><span class="tx">You keep <b>100% of the block reward</b> — the full subsidy goes to the miner, forever.</span></div>
+            <div class="step"><span class="n">1</span><span class="tx">Use any <b>Kaspa miner</b> (kHeavyHash). The machines and software you already run work unchanged.</span></div>
+            <div class="step"><span class="n">2</span><span class="tx">Point it at a <b>ZKas pool</b>. Every share of work then earns on both networks.</span></div>
+            <div class="step"><span class="n">3</span><span class="tx">You keep <b>100% of the block reward</b>, forever.</span></div>
           </div>
           <a class="vlink" href="https://services.zkas.info/earn/" target="_blank" rel="noopener">Mining pools ↗</a>&nbsp;&nbsp;<a class="vlink" href="https://docs.zkas.info/mining/" target="_blank" rel="noopener">Mining docs ↗</a>
         </div>
-        <div class="note"><h4>One grind, two chains</h4><p>A single kHeavyHash solution can be valid on <b>both Kaspa and ZKas</b> at once. Miners point existing hardware at both — ZKas inherits Kaspa-grade security at no extra energy, and no new ASIC exists to centralise it.</p></div>
-      </div>
-
-      <!-- BUILD -->
-      <div class="view" id="view-build" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Freedom to build</span>
-          <h2>A private rail you can <span class="grad-text">build on today.</span></h2>
-          <p>Six privacy primitives ship on mainnet today. Compose them with the SDK — no virtual machine, no gas auction, no public mempool to front-run. <b>38 products are live or buildable right now.</b></p></div>
-        <div class="prims">
-          <div class="prim"><span class="ix">01</span><h3>Shielded notes</h3><p>Bearer value with no lineage — nothing to trace, taint or freeze.</p></div>
-          <div class="prim"><span class="ix">02</span><h3>Encrypted memos</h3><p>512 bytes of authenticated, encrypted data on every action.</p></div>
-          <div class="prim"><span class="ix">03</span><h3>Viewing keys</h3><p>Disclose to one auditor, scoped. The public still sees nothing.</p></div>
-          <div class="prim"><span class="ix">04</span><h3>Payment proofs</h3><p>Prove one payment to one party without exposing your wallet.</p></div>
-          <div class="prim"><span class="ix">05</span><h3>Unlinkable addresses</h3><p>A fresh address for every payer, all from one wallet.</p></div>
-          <div class="prim"><span class="ix">06</span><h3>Atomic bundles</h3><p>One transaction, up to 512 actions, all-or-nothing.</p></div>
-        </div>
-        <div class="bx">
-          <div class="bx-h"><span class="scmp-h">What you can build — live or on the SDK today</span>
-            <div class="bx-tabs" role="tablist" aria-label="Idea categories"><button class="bx-tab on" type="button" role="tab" data-t="pay" aria-selected="true">Payments</button><button class="bx-tab" type="button" role="tab" data-t="con" aria-selected="false">Consumer</button><button class="bx-tab" type="button" role="tab" data-t="biz" aria-selected="false">Business</button><button class="bx-tab" type="button" role="tab" data-t="inf" aria-selected="false">Privacy infra</button></div></div>
-          <div class="bx-grid">
-            <div class="bx-cards">
-              <button class="bx-card" type="button" data-t="pay" data-i="0"><b>Un-freezable money<span class="itag live">live</span></b><span>Every ZKAS is identical — no lineage, no taint, nothing anyone can blacklist or freeze.</span></button>
-              <button class="bx-card" type="button" data-t="pay" data-i="1"><b>Split payouts, all-or-nothing<span class="itag live">live</span></b><span>One payment fans out to many recipients atomically — royalty splits, DAO payouts, supplier chains.</span></button>
-              <button class="bx-card" type="button" data-t="pay" data-i="2"><b>Frozen-proof checkout<span class="itag">sdk · today</span></b><span>Sub-second, near-zero-fee, chargeback-free payments no acquirer can freeze — with auto-settle to USD.</span></button>
-              <button class="bx-card" type="button" data-t="con" data-i="3" hidden><b>Front-run-proof wallets<span class="itag live">live</span></b><span>No public mempool and hidden amounts — MEV can’t exist. A decoy wallet protects you under coercion.</span></button>
-              <button class="bx-card" type="button" data-t="con" data-i="4" hidden><b>Gift cards, tickets &amp; licences<span class="itag">sdk · today</span></b><span>Value and right-of-use in one private note — no issuer database of who holds what.</span></button>
-              <button class="bx-card" type="button" data-t="con" data-i="5" hidden><b>Canary addresses<span class="itag">sdk · today</span></b><span>Give every company its own address — a breach dump names the leaker instantly.</span></button>
-              <button class="bx-card" type="button" data-t="biz" data-i="6" hidden><b>Revealable notarisation<span class="itag live">live</span></b><span>Commit a hidden fact to proof-of-work and reveal it later — to whoever you choose.</span></button>
-              <button class="bx-card" type="button" data-t="biz" data-i="7" hidden><b>Private payroll &amp; donations<span class="itag">sdk · today</span></b><span>Staff can’t be ranked by wallet — and a donor can still prove the gift.</span></button>
-              <button class="bx-card" type="button" data-t="biz" data-i="8" hidden><b>Sealed-bid auctions<span class="itag">sdk · today</span></b><span>Bids stay secret until the close — tenders, procurement, drops.</span></button>
-              <button class="bx-card" type="button" data-t="inf" data-i="9" hidden><b>Trustless burn address<span class="itag live">live</span></b><span>An address anyone can recompute and no one can spend — destroy value provably.</span></button>
-              <button class="bx-card" type="button" data-t="inf" data-i="10" hidden><b>Tripwire notes<span class="itag">sdk · today</span></b><span>Move the money and a document is published — enforced by consensus itself.</span></button>
-              <button class="bx-card" type="button" data-t="inf" data-i="11" hidden><b>Whistleblower dead-drop<span class="itag">sdk · today</span></b><span>Pay a source with no counterparty graph to subpoena; memos carry files both ways.</span></button>
-            </div>
-            <div class="bx-detail cx" aria-live="polite">
-              <div class="cx-h"><div class="cx-lw"><i></i><span class="cx-l">Encrypted memo</span></div><span class="cx-n"><b id="cxN">0</b> / 512 B</span></div>
-              <div class="cx-bar"><i id="cxBar"></i></div>
-              <div class="cx-top"><span class="bx-tag" id="bxTag"></span></div>
-              <h3 id="bxT"></h3>
-              <pre class="cx-body" id="cxBody"></pre>
-              <h5>Why only on ZKas</h5>
-              <p class="bx-w" id="bxW"></p>
-              <div class="bx-pr" id="bxP"></div>
-            </div>
+            
           </div>
-          <div class="bx-foot"><span><b>7</b> live on mainnet</span><span><b>31</b> buildable on the SDK</span><span><b>79</b> ideas mapped</span></div>
         </div>
-        <div class="actions"><a class="btn btn-ghost" href="https://docs.zkas.info/integrate/" target="_blank" rel="noopener">Integration docs</a><a class="btn btn-ghost" href="https://zkas.info/code/sdk" target="_blank" rel="noopener">SDK</a><a class="btn btn-ghost" href="https://zkas.info/code/gateway" target="_blank" rel="noopener">Payment gateway</a><a class="btn btn-primary" href="/plan-draft-public/">Idea map ↗</a></div>
-      </div>
+                      </div>
+
 
       <!-- GET -->
       <div class="view" id="view-get" role="tabpanel">
-        <div class="vhead"><span class="eyebrow">Your move</span><h2>Claim your <span class="grad-text">freedom.</span></h2></div>
+        <div class="eco" id="eco">
+          <div class="eco-h"><span class="eyebrow">Ecosystem</span><h3>Who already supports <span class="grad-text">ZKas.</span></h3>
+            <p>Exchanges, pools, trackers and community projects that list, mine or build on ZKas.</p></div>
+          <div class="orb" id="orb">
+            <i class="orb-l l1"></i><i class="orb-l l2"></i><i class="orb-l l3"></i><i class="orb-p"></i><i class="orb-p p2"></i>
+            <div class="orb-ring g1"><a class="orb-t" data-k="0" href="https://nonkyc.io/market/ZKAS_USDT" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:50.00%;top:30.50%"><span class="orb-u"><img src="/img/eco/nonkyc.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="1" href="https://ai-uncensored.online/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:33.11%;top:59.75%"><span class="orb-u"><img src="/img/eco/uncensored.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a></div>
+            <div class="orb-ring g2"><a class="orb-t" data-k="2" href="https://k1pool.com/pool/kaspa" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:77.28%;top:34.25%"><span class="orb-u"><img src="/img/eco/k1pool.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="3" href="https://kekpool.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:50.00%;top:81.50%"><span class="orb-u"><img src="/img/eco/kekpool.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="4" href="https://rkstratum.rustykaspa.org/bridges?mode=multicoin" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:22.72%;top:34.25%"><span class="orb-u"><img src="/img/eco/rkstratum.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a></div>
+            <div class="orb-ring g3"><a class="orb-t" data-k="5" href="https://miningpoolstats.stream/zkas" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:65.05%;top:8.65%"><span class="orb-u"><img src="/img/eco/miningpoolstats.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="6" href="https://www.hashrate.no/coins/zkas" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:89.88%;top:31.40%"><span class="orb-u"><img src="/img/eco/hashrateno.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="7" href="https://whattomine.com/coins/482-zkas-kheavyhash" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:91.35%;top:65.05%"><span class="orb-u"><img src="/img/eco/whattomine.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="8" href="https://minerstat.com/coin/ZKAS" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:68.60%;top:89.88%"><span class="orb-u"><img src="/img/eco/minerstat.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="9" href="https://www.coingecko.com/en/coins/zkas" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:34.95%;top:91.35%"><span class="orb-u"><img src="/img/eco/coingecko.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="10" href="https://zkas.io/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:10.12%;top:68.60%"><span class="orb-u"><img src="/img/eco/zkasio.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a><a class="orb-t" data-k="11" href="https://zkas.stream/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="left:8.65%;top:34.95%"><span class="orb-u"><img src="/img/eco/zkasstream.webp" width="80" height="80" alt="" loading="lazy" decoding="async"></span></a></div>
+            <span class="orb-core"><img src="/logo-180.png" width="180" height="180" alt="ZKas"></span>
+            <span class="orb-tip" id="orbTip" hidden><b></b><span></span></span>
+          </div>
+          <div class="eco-side">
+            <a class="eco-now" id="ecoNow" target="_blank" rel="noopener" hidden><span class="eco-nf" id="ecoNowF"></span><span class="eco-nt"><b id="ecoNowN"></b><span id="ecoNowK"></span></span><i>↗</i></a>
+            <div class="eco-list"><div class="eco-g"><span class="eco-k">Exchange</span><div class="eco-gl"><a class="eco-chip" data-k="0" href="https://nonkyc.io/market/ZKAS_USDT" target="_blank" rel="noopener"><b class="eco-n">NonKYC</b></a></div></div><div class="eco-g"><span class="eco-k">Mining pool</span><div class="eco-gl"><a class="eco-chip" data-k="2" href="https://k1pool.com/pool/kaspa" target="_blank" rel="noopener"><b class="eco-n">K1Pool</b></a><a class="eco-chip" data-k="3" href="https://kekpool.com" target="_blank" rel="noopener"><b class="eco-n">KekPool</b></a></div></div><div class="eco-g"><span class="eco-k">Mining software</span><div class="eco-gl"><a class="eco-chip" data-k="4" href="https://rkstratum.rustykaspa.org/bridges?mode=multicoin" target="_blank" rel="noopener"><b class="eco-n">RK-Stratum</b></a></div></div><div class="eco-g"><span class="eco-k">Mining statistics</span><div class="eco-gl"><a class="eco-chip" data-k="5" href="https://miningpoolstats.stream/zkas" target="_blank" rel="noopener"><b class="eco-n">MiningPoolStats</b></a><a class="eco-chip" data-k="6" href="https://www.hashrate.no/coins/zkas" target="_blank" rel="noopener"><b class="eco-n">hashrate.no</b></a><a class="eco-chip" data-k="7" href="https://whattomine.com/coins/482-zkas-kheavyhash" target="_blank" rel="noopener"><b class="eco-n">WhatToMine</b></a><a class="eco-chip" data-k="8" href="https://minerstat.com/coin/ZKAS" target="_blank" rel="noopener"><b class="eco-n">minerstat</b></a></div></div><div class="eco-g"><span class="eco-k">Price tracker</span><div class="eco-gl"><a class="eco-chip" data-k="9" href="https://www.coingecko.com/en/coins/zkas" target="_blank" rel="noopener"><b class="eco-n">CoinGecko</b></a></div></div><div class="eco-g"><span class="eco-k">Community site</span><div class="eco-gl"><a class="eco-chip" data-k="10" href="https://zkas.io/" target="_blank" rel="noopener"><b class="eco-n">zkas.io</b></a><a class="eco-chip" data-k="11" href="https://zkas.stream/" target="_blank" rel="noopener"><b class="eco-n">ZKAS Stream</b></a></div></div><div class="eco-g"><span class="eco-k">Accepts ZKAS</span><div class="eco-gl"><a class="eco-chip" data-k="1" href="https://ai-uncensored.online/" target="_blank" rel="noopener"><b class="eco-n">Uncensored AI</b></a></div></div></div>
+            <a class="vlink eco-add" href="https://discord.gg/jysMS4XNFT" target="_blank" rel="noopener">Run a service for ZKas? Get listed ↗</a>
+          </div>
+        </div>
+        <div class="vhead"><h2>Get ZKAS</h2></div>
         <div class="funnel">
-          <a class="fcard" href="https://services.zkas.info/store/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6a2 2 0 0 1 2-2h11a1 1 0 1 1 0 2H6v10h13v-3a1 1 0 1 1 2 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6zm13 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></span><h3>Get a wallet <span class="arr">↗</span></h3><p>Non-custodial. Your seed never leaves the device — the daemon only sees a viewing key.</p><span class="tag">Android · desktop · web</span></a>
-          <a class="fcard" href="/trade"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7h13l-2.3-2.3a1 1 0 0 1 1.4-1.4l4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4L16 9H3a1 1 0 0 1 0-2zm18 10H8l2.3 2.3a1 1 0 0 1-1.4 1.4l-4-4a1 1 0 0 1 0-1.4l4-4a1 1 0 0 1 1.4 1.4L8 15h13a1 1 0 0 1 0 2z"/></svg></span><h3>Buy ZKAS <span class="arr">↗</span></h3><p>Trade on NonKYC and Neoxa, or swap peer-to-peer at the ZKas OTC desk.</p><span class="tag">exchanges · OTC</span></a>
-          <a class="fcard" href="https://services.zkas.info/earn/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a1 1 0 0 1 1 1v2.06a7 7 0 0 1 5.94 5.94H21a1 1 0 1 1 0 2h-2.06A7 7 0 0 1 13 18.94V21a1 1 0 1 1-2 0v-2.06A7 7 0 0 1 5.06 13H3a1 1 0 1 1 0-2h2.06A7 7 0 0 1 11 5.06V3a1 1 0 0 1 1-1zm0 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></span><h3>Mine it <span class="arr">↗</span></h3><p>The fairest way in. Point kHeavyHash hashrate at a pool and merge-mine beside Kaspa.</p><span class="tag on">primary on-ramp</span></a>
-          <a class="fcard" href="https://docs.zkas.info/node/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm3 3.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM4 13h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1zm3 3.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><h3>Run a node <span class="arr">↗</span></h3><p>Validate the chain and serve shielded history. Pruned nodes still hand out full wallet history.</p><span class="tag">open source</span></a>
-          <a class="fcard" href="https://docs.zkas.info/integrate/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg></span><h3>Build &amp; accept <span class="arr">↗</span></h3><p>SDK, protocol reference and a merchant gateway with invoices, webhooks and WooCommerce.</p><span class="tag on">shipped</span></a>
-          <a class="fcard" href="https://explorer.zkas.info" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 3a8 8 0 1 0 4.9 14.32l3.4 3.39a1 1 0 0 0 1.4-1.42l-3.39-3.39A8 8 0 0 0 11 3zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg></span><h3>Explore the chain <span class="arr">↗</span></h3><p>Live BlockDAG, miners, reorgs and the shielded-state turnstile — all verifiable.</p><span class="tag">live explorer</span></a>
+          <a class="fcard" href="/wallet"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6a2 2 0 0 1 2-2h11a1 1 0 1 1 0 2H6v10h13v-3a1 1 0 1 1 2 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6zm13 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></span><h3>Get a wallet <span class="arr">↗</span></h3><p>Your keys stay on your device. No account and no email.</p></a>
+          <a class="fcard" href="/trade"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7h13l-2.3-2.3a1 1 0 0 1 1.4-1.4l4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4L16 9H3a1 1 0 0 1 0-2zm18 10H8l2.3 2.3a1 1 0 0 1-1.4 1.4l-4-4a1 1 0 0 1 0-1.4l4-4a1 1 0 0 1 1.4 1.4L8 15h13a1 1 0 0 1 0 2z"/></svg></span><h3>Buy ZKAS <span class="arr">↗</span></h3><p>Trade on NonKYC.</p></a>
+          <a class="fcard" href="https://services.zkas.info/earn/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a1 1 0 0 1 1 1v2.06a7 7 0 0 1 5.94 5.94H21a1 1 0 1 1 0 2h-2.06A7 7 0 0 1 13 18.94V21a1 1 0 1 1-2 0v-2.06A7 7 0 0 1 5.06 13H3a1 1 0 1 1 0-2h2.06A7 7 0 0 1 11 5.06V3a1 1 0 0 1 1-1zm0 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></span><h3>Mine it <span class="arr">↗</span></h3><p>The fairest way in. Earn ZKAS with a Kaspa miner you already run.</p></a>
+          <a class="fcard" href="https://docs.zkas.info/node/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm3 3.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM4 13h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1zm3 3.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><h3>Run a node <span class="arr">↗</span></h3><p>Check every block yourself and help other wallets sync.</p></a>
+          <a class="fcard" href="https://docs.zkas.info/integrate/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg></span><h3>Build &amp; accept <span class="arr">↗</span></h3><p>SDK, protocol reference and a merchant gateway with invoices, webhooks, WooCommerce and BTCPay Server.</p></a>
+          <a class="fcard" href="https://explorer.zkas.info" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 3a8 8 0 1 0 4.9 14.32l3.4 3.39a1 1 0 0 0 1.4-1.42l-3.39-3.39A8 8 0 0 0 11 3zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg></span><h3>Explore the network <span class="arr">↗</span></h3><p>Live blocks, miners and private payments, all verifiable.</p></a>
+        </div>
+
+      </div>
+
+      <!-- QUESTIONS -->
+      <div class="view" id="view-faq" role="tabpanel">
+        <div class="vhead"><span class="eyebrow">Questions</span>
+          <h2>Questions, <span class="grad-text">answered.</span></h2></div>
+        <div class="faq">
+          <details class="faq-i" open><summary>What is ZKas?</summary><p>Private digital cash. Every payment hides the amount, the sender and the recipient, and arrives in about a second. It is built on Kaspa and Zcash technology and has been live since 26 July 2026.</p></details>
+          <details class="faq-i"><summary>How is it different from Monero and Zcash?</summary><p>Monero is private for everyone, but a block takes about two minutes. On Zcash privacy is optional and a block takes about 25 seconds. ZKas is private for everyone and makes a block every second.</p></details>
+          <details class="faq-i"><summary>If amounts are hidden, how do we know nobody printed coins?</summary><p>Single amounts are private, but the total supply is public. Every node checks it on every block, and anyone can read the number on the explorer.</p></details>
+          <details class="faq-i"><summary>Did anyone get coins before the public?</summary><p>No. There was no premine, no presale and no team allocation. The first block paid nobody, and it is tied to a Bitcoin block, so nothing could be mined in secret beforehand.</p></details>
+          <details class="faq-i"><summary>Can I prove a payment or show my history when I need to?</summary><p>Yes, and only when you choose. You can prove one single payment to one person, or give a view-only key to an accountant or an exchange. Nobody else sees anything.</p></details>
+          <details class="faq-i"><summary>How do I get ZKAS?</summary><p>Install the wallet, then buy ZKAS on NonKYC, or earn it with a Kaspa miner. The three doors are right below.</p></details>
         </div>
         <footer class="mfoot">
           <span class="mf-brand"><span class="grad-text">Z</span>Kas</span>
           <span class="mf-tag">Private money. One block per second.</span>
+          <nav class="mf-links" aria-label="Site">
+            <div><h4>Get started</h4><a href="/wallet">Get the wallet</a><a href="/trade">Buy ZKAS</a><a href="/downloads/">Downloads</a><a href="https://services.zkas.info/earn/" target="_blank" rel="noopener">Mining pools</a></div>
+            <div><h4>Learn</h4><a href="/whitepaper.html">Whitepaper</a><a href="https://docs.zkas.info/" target="_blank" rel="noopener">Docs</a><a href="/fair-launch/">Fair-launch proof</a><a href="/verify/">Verify</a></div>
+            <div><h4>Network</h4><a href="https://explorer.zkas.info/" target="_blank" rel="noopener">Explorer</a><a href="/reserves.html">Reserves</a><a href="/fundraising">Listing fund</a><a href="/code">Source code</a></div>
+          </nav>
           <nav class="mf-soc" aria-label="ZKas community">
             <a href="/blogs">Blogs</a>
             <a href="https://discord.gg/jysMS4XNFT" target="_blank" rel="noopener">Discord</a>
@@ -921,16 +1560,16 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
   </section>
 </div>
 
-<div class="modal-bg" id="proofModal" role="dialog" aria-modal="true" aria-label="No premine — verifiable" hidden>
+<div class="modal-bg" id="proofModal" role="dialog" aria-modal="true" aria-label="No premine: verifiable" hidden>
   <div class="modal">
     <button class="modal-close" id="proofClose" type="button" aria-label="Close">✕</button>
-    <div class="modal-head"><span class="eyebrow">Verifiable — not a claim</span><h3>No premine</h3><p>No presale, no founder allocation, no airdrop. Every ZKAS was mined, from block one.</p></div>
+    <div class="modal-head"><span class="eyebrow">Verifiable on chain</span><h3>No premine</h3><p>No presale, no founder allocation, no airdrop. Every ZKAS was mined, from block one.</p></div>
     <div class="modal-body">
       <div class="pitem"><h4><span class="ix">01</span>The genesis coinbase is unspendable</h4><p>Genesis pays its reward to a one-byte <b>OP_FALSE</b> script. No signature can ever satisfy it, so the genesis output can never be spent. The ledger starts at an effective balance of zero, not an allocation.</p></div>
-      <div class="pitem"><h4><span class="ix">02</span>Genesis is anchored to Bitcoin</h4><p>The genesis coinbase embeds the height and hash of <b>Bitcoin block 959,713</b> — unknowable before that block was mined. It proves genesis was cut <i>after</i> that moment, ruling out a privately pre-mined, backdated chain.</p><div class="codeline">zkas-mainnet btc#959713<br>00000000000000000001ef962f5604c074751cc75671e798d8b71e592a965a1f</div></div>
-      <div class="pitem"><h4><span class="ix">03</span>No easy-mining window</h4><p>Genesis was cut at a real target — roughly <b>50 TH/s</b> at one block per second — with ordinary difficulty from block one. No low-difficulty ramp for insiders.</p></div>
-      <div class="pitem"><h4><span class="ix">04</span>Miner keeps 100%</h4><p>Issuance is proof-of-work only — every coin is mined. The <b>whole block subsidy goes to the miner</b>, forever.</p></div>
-      <div class="pitem"><h4><span class="ix">—</span>Live and final</h4><p>Mainnet live since July 2026 — the genesis is final. Orchard shielded state under GHOSTDAG ordering, backed by the full consensus test suite. <b>Every wallet is non-custodial.</b></p></div>
+      <div class="pitem"><h4><span class="ix">02</span>Genesis is anchored to Bitcoin</h4><p>The genesis coinbase embeds the height and hash of <b>Bitcoin block 959,713</b>, which was unknowable before that block was mined. It proves genesis was cut <i>after</i> that moment, ruling out a privately pre-mined, backdated chain.</p><div class="codeline">zkas-mainnet btc#959713<br>00000000000000000001ef962f5604c074751cc75671e798d8b71e592a965a1f</div></div>
+      <div class="pitem"><h4><span class="ix">03</span>No easy-mining window</h4><p>Genesis was cut at a real target, roughly <b>50 TH/s</b> at one block per second, with ordinary difficulty from block one. No low-difficulty ramp for insiders.</p></div>
+      <div class="pitem"><h4><span class="ix">04</span>Miner keeps 100%</h4><p>Issuance is proof-of-work only: every coin is mined. The <b>whole block subsidy goes to the miner</b>, forever.</p></div>
+      <div class="pitem"><h4><span class="ix">—</span>Live and final</h4><p>Mainnet live since July 2026, and the genesis is final. Orchard shielded state under GHOSTDAG ordering, backed by the full consensus test suite. <b>Every wallet is non-custodial.</b></p></div>
       <div class="actions"><a class="btn btn-ghost" href="/whitepaper.html#s11" target="_blank" rel="noopener">Whitepaper §11.1</a><a class="btn btn-ghost" href="https://zkas.info/code/rusty" target="_blank" rel="noopener">Verify in source</a></div>
     </div>
   </div>
@@ -948,7 +1587,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
   function tr(s){return (I18N.d&&I18N.d[s])||s}
   function tf(s,o){return tr(s).replace(/\{(\w+)\}/g,function(m,k){return o[k]!=null?o[k]:m})}
   function cmpLabels(){var hs=$$('table.cmp thead th');$$('table.cmp tbody tr').forEach(function(tr){$$('td',tr).forEach(function(td,i){if(hs[i+1])td.setAttribute('data-h',hs[i+1].textContent.trim())})})}
-  var LV={};function relabel(){cmpLabels();if(typeof fitRail==='function')fitRail();if(window.__bpopLab)window.__bpopLab();if(LV.rw!=null)setV('rewardNow',tf('{v} now',{v:LV.rw.toFixed(2)}));if(LV.dp!=null){setV('reorgCount',tf('max depth {d}',{d:LV.dp}));setV('deepest',tf('depth {d}',{d:LV.dp}));setV('deepest2',tf('depth {d}',{d:LV.dp}))}if(LV.ms)drawMiners(LV.ms)}
+  var LV={};function relabel(){cmpLabels();if(typeof fitRail==='function')fitRail();if(window.__bpopLab)window.__bpopLab();if(LV.rw!=null)setV('rewardNow',tf('{v} now',{v:LV.rw.toFixed(2)}));if(LV.dp!=null){setV('reorgCount',tf('max depth {d}',{d:LV.dp}));setV('deepest',tf('{d} blocks',{d:LV.dp}));setV('deepest2',tf('depth {d}',{d:LV.dp}))}if(LV.ms)drawMiners(LV.ms);if(window.__v2lab)window.__v2lab()}
   cmpLabels();
   function setV(n,v){$$('[data-v="'+n+'"]').forEach(function(e){e.textContent=v})}
   function fJSON(p){return fetch(API+p,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
@@ -960,7 +1599,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
   var dagCtl=null, curView='overview';
 
   (function(){var root=document.documentElement,b=$('#themeBtn');
-    function cur(){return root.getAttribute('data-theme')||'dark'}
+    function cur(){return root.getAttribute('data-theme')||'light'}
     function paint(){b.textContent=cur()==='dark'?'☀':'☾'}
     paint();b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('zkas-theme',n)}catch(e){}paint();drawEmission();drawPulseLast();drawNodesLast();drawHistoLast();if(dagCtl)dagCtl.refresh()});
   })();
@@ -996,13 +1635,13 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
       var nc=Number(d.noteCount);$$('[data-v="notes"]').forEach(function(el){countUp(el,nc)});setV('notes2',(nc/1e6).toFixed(1)+'M');
       var out=Number(d.turnstileOut)||0;setV('deshielded',fmtInt(out));
       var pct=out===0?'100%':(100-100*out/Number(d.turnstileIn)).toFixed(4)+'%';setV('shielded',pct);setV('shieldedBig',pct);
-      if(d.emissionPerBlock){LV.rw=d.emissionPerBlock;setV('rewardNow',tf('{v} now',{v:LV.rw.toFixed(2)}));setV('rewardNow2',d.emissionPerBlock.toFixed(2)+' ZKAS');markNow(d.emissionPerBlock)}}).catch(function(){});
+      if(d.emissionPerBlock){LV.rw=d.emissionPerBlock;setV('rewardNow',tf('{v} now',{v:LV.rw.toFixed(2)}));setV('rewardNow2',d.emissionPerBlock.toFixed(2)+' ZKAS');markNow(d.emissionPerBlock);window.__mk.rw=d.emissionPerBlock;window.__earn()}}).catch(function(){});
     fJSON('/info/pulse').then(function(d){var bt=d.averageBlockTime15m;setV('btime',bt?bt.toFixed(2)+' s':'—');
       if(d.bps15m)window.__zkBps=d.bps15m;var bps=d.bps15m?d.bps15m.toFixed(2):'—';setV('bps',bps);setV('bps3',bps+' b/s');lastBins=d.blockBins||[];drawPulseLast()}).catch(function(){});
-    fJSON('/info/blockdag').then(function(d){setV('hash',fmtHash(Number(d.difficulty)*2))}).catch(function(){});
-    fJSON('/info/nodes').then(function(d){lastNodes=d.countries||[];drawNodesLast()}).catch(function(){});
+    fJSON('/info/blockdag').then(function(d){setV('hash',fmtHash(Number(d.difficulty)*2));window.__mk.zh=Number(d.difficulty)*2;window.__earn()}).catch(function(){});
+    fJSON('/info/nodes').then(function(d){lastNodes=d.countries||[];if(d.totals){LV.nn=d.totals.nodes;LV.nc=d.totals.countries;if(window.__v2lab)window.__v2lab()}drawNodesLast()}).catch(function(){});
     fJSON('/info/miners?window=1h').then(function(d){if(d.networkHashrate)setV('hash',fmtHash(d.networkHashrate));drawMiners(d.miners||[])}).catch(function(){});
-    fJSON('/info/reorgs?window=24h').then(function(d){lastHisto=d;LV.dp=d.deepest||'—';setV('reorgCount',tf('max depth {d}',{d:d.deepest||'—'}));setV('deepest',tf('depth {d}',{d:d.deepest||'—'}));setV('deepest2',tf('depth {d}',{d:d.deepest||'—'}));drawHistoLast()}).catch(function(){});
+    fJSON('/info/reorgs?window=24h').then(function(d){lastHisto=d;LV.dp=d.deepest||'—';setV('reorgCount',tf('max depth {d}',{d:d.deepest||'—'}));setV('deepest',tf('{d} blocks',{d:d.deepest||'—'}));setV('deepest2',tf('depth {d}',{d:d.deepest||'—'}));drawHistoLast()}).catch(function(){});
     fetch(API+'/circulating',{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){setV('circ',fmtInt(v)+' ZKAS')}).catch(function(){});
   }
 
@@ -1036,7 +1675,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
     svg.innerHTML=g;setV('nodesTotal',total);setV('nodes',total);
     var leg=$('#nodeLegend');if(leg)leg.innerHTML=cs.slice(0,7).map(function(c){return '<div class="row"><span class="co">'+esc(c.name)+'</span><span class="bar" style="width:'+(90*c.count/maxc).toFixed(0)+'px"></span><span class="ct">'+c.count+'</span></div>'}).join('')}
   function drawMiners(ms){LV.ms=ms;var bar=$('#hbar'),leg=$('#hleg');if(!bar)return;var top=ms.slice(0,6),rest=ms.slice(6).reduce(function(a,m){return a+m.share},0),cols=['#18d8bd','#59f0ff','#8ad6b4','#5fb6c9','#b7f05a','#f1ba70'],h='',lh='';
-    top.forEach(function(m,i){var p=m.share*100;h+='<span style="width:'+p.toFixed(2)+'%;background:'+cols[i]+'" title="'+esc(m.name)+' '+p.toFixed(1)+'%"></span>';lh+='<div class="it"><span class="sw" style="background:'+cols[i]+'"></span>'+esc(m.name)+'<b>'+p.toFixed(1)+'%</b></div>'});
+    top.forEach(function(m,i){var p=m.share*100;h+='<span style="width:'+p.toFixed(2)+'%;background:'+cols[i]+'" title="'+esc(m.name)+' '+p.toFixed(1)+'%"></span>';lh+='<div class="it"><span class="sw" style="background:'+cols[i]+'"></span><span class="nm" title="'+esc(m.name)+'">'+esc(m.name)+'</span><b>'+p.toFixed(1)+'%</b></div>'});
     if(rest>0.0001){h+='<span style="width:'+(rest*100).toFixed(2)+'%;background:var(--line)"></span>';lh+='<div class="it"><span class="sw" style="background:var(--line)"></span>'+esc(tr('Others'))+'<b>'+(rest*100).toFixed(1)+'%</b></div>'}
     bar.innerHTML=h;leg.innerHTML=lh;setV('minerN',tf('{n} miners',{n:ms.length}))}
 
@@ -1046,7 +1685,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
     rows.forEach(function(b){var fresh=feedInit&&!feedSeen[b.block_hash];
       html+='<div class="feed-row'+(fresh?' fresh':'')+'"><span class="bs">#'+(Number(b.blueScore).toLocaleString('en-US'))+'</span><span class="hx">'+b.block_hash.slice(0,10)+'…</span></div>'});
     el.innerHTML=html;feedSeen={};rows.forEach(function(b){feedSeen[b.block_hash]=1});feedInit=true;}
-    window.__seedList=list;if(window.__dagIngest)window.__dagIngest(list)}).catch(function(){})}
+    window.__seedList=list;if(window.__dagIngest)window.__dagIngest(list);if(window.__payScan)window.__payScan(list)}).catch(function(){})}
 
   var LAUNCH=new Date('2026-07-26T00:00:00Z').getTime(),nowM=null,nowR=null;
   function rewardAt(m){if(m>=24)return 0.6;var r=60*Math.pow(2,-m/3);return r<6?6:r}
@@ -1058,7 +1697,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
     s+='<defs><linearGradient id="emA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+fg+'" stop-opacity="0.28"/><stop offset="1" stop-color="'+fg+'" stop-opacity="0.01"/></linearGradient></defs>';
     s+='<path d="'+d+' L'+X(MAXM).toFixed(1)+' '+Y(0).toFixed(1)+' L'+L+' '+Y(0).toFixed(1)+' Z" fill="url(#emA)"/>';
     s+='<path d="'+d+'" fill="none" stroke="'+fg+'" stroke-width="2.5" stroke-linejoin="round"/>';
-    [[0,'Launch'],[3,'3 mo'],[12,'1 yr'],[24,'2 yr'],[30,'tail']].forEach(function(t){s+='<text x="'+X(t[0]).toFixed(1)+'" y="'+(H-10)+'" text-anchor="'+(t[0]===0?'start':t[0]>=30?'end':'middle')+'">'+tr(t[1])+'</text>'});
+    [[0,'Launch'],[12,'1 yr'],[24,'2 yr'],[30,'tail']].forEach(function(t){s+='<text x="'+X(t[0]).toFixed(1)+'" y="'+(H-10)+'" text-anchor="'+(t[0]===0?'start':t[0]>=30?'end':'middle')+'">'+tr(t[1])+'</text>'});
     if(nowM!=null){var nx=X(nowM),ny=Y(nowR);s+='<line x1="'+nx.toFixed(1)+'" y1="'+T+'" x2="'+nx.toFixed(1)+'" y2="'+(H-B)+'" stroke="'+cyan+'" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>';s+='<circle cx="'+nx.toFixed(1)+'" cy="'+ny.toFixed(1)+'" r="4.5" fill="'+cyan+'" stroke="'+panel+'" stroke-width="2"/>';s+='<text x="'+nx.toFixed(1)+'" y="'+(T-4)+'" text-anchor="middle" fill="'+cyan+'">'+tf('now · {v}',{v:nowR.toFixed(1)})+'</text>'}
     svg.innerHTML=s}
 
@@ -1141,7 +1780,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
 
   /* live race: blocks produced since this page was opened (ZKas at live rate; Zcash/Monero at protocol targets) */
   (function(){var T=$('#raceT');if(!T)return;var box=T.closest('.race'),say=$('#raceSay'),t0=performance.now(),last=t0,zk=0,vis=false,lastSay=0;
-    var L=[{k:'Z',t:0},{k:'C',t:75},{k:'M',t:120}].map(function(o){o.tiles=$('#rt'+o.k);o.prog=$('#rp'+o.k);o.cnt=$('#rc'+o.k);o.nx=$('#rn'+o.k);o.n=0;o.r=0;return o});
+    var L=[{k:'Z',t:0},{k:'C',t:25},{k:'M',t:120}].map(function(o){o.tiles=$('#rt'+o.k);o.prog=$('#rp'+o.k);o.cnt=$('#rc'+o.k);o.nx=$('#rn'+o.k);o.n=0;o.r=0;return o});
     var mini=$('.rmini'),mT=$('#rmT'),mZ=$('#rmZ'),mC=$('#rmC'),mM=$('#rmM'),mX=$('#rmX'),mS=$('#rmS'),mP=$('#rmP'),mr=0,lastMini=0;
     new IntersectionObserver(function(es){var e=es[0];vis=e.isIntersecting;
       if(mini)mini.classList.toggle('show',!vis)},{threshold:0}).observe(box);
@@ -1149,26 +1788,29 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
     function fmt(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
     function add(o,k,anim){var f=document.createDocumentFragment();for(var i=0;i<k;i++){var t=document.createElement('i');if(anim)t.className='pop';f.appendChild(t)}o.tiles.appendChild(f);while(o.tiles.children.length>64)o.tiles.removeChild(o.tiles.firstChild)}
     function bump(el){el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');setTimeout(function(){el.classList.remove('bump')},180)}
+    function fall(host,rv){if(RM||!host)return;var f=document.createElement('i');f.className='rm-fall'+(rv?' rv':'');host.appendChild(f);setTimeout(function(){f.remove()},760)}
     function setH(el,h){if(el.__h!==h){el.__h=h;el.innerHTML=h}}function setT(el,t){if(el.__t!==t){el.__t=t;el.textContent=t}}function setW(el,w){if(el.__w!==w){el.__w=w;el.style.width=w}}
     var lastFr=-1e9;(function fr(now){if(now-lastFr<50){requestAnimationFrame(fr);return}lastFr=now;var el=(now-t0)/1000;zk=el*(window.__zkBps||1);
       for(var j=0;j<L.length;j++){var o=L[j],v=o.t?el/o.t:zk,n=Math.floor(v);o.n=n;
-        if(vis){if(n>o.r){var k=n-o.r;add(o,Math.min(k,64),k<4);o.r=n;o.cnt.textContent=n.toLocaleString();bump(o.cnt);
-            var tr=o.tiles.parentElement;tr.classList.remove('flash');void tr.offsetWidth;tr.classList.add('flash')}
+        if(vis){if(n>o.r){var k=n-o.r;add(o,Math.min(k,64),k<4);o.r=n;var dl=k<4&&!RM?400:0;(function(o,n,dl){setTimeout(function(){o.cnt.textContent=n.toLocaleString();bump(o.cnt)},dl)})(o,n,dl);
+            var tr=o.tiles.parentElement;setTimeout(function(){tr.classList.remove('flash');void tr.offsetWidth;tr.classList.add('flash')},dl)}
           setW(o.prog,((v-n)*100).toFixed(1)+'%');if(o.nx)setH(o.nx,tf('next <span class="lng">block </span>in {t}',{t:fmt(o.t-(el%o.t))}))}}
       if(mini&&!vis){var zz=L[0].n;setT(mT,fmt(el));setW(mP,((zk-Math.floor(zk))*100).toFixed(1)+'%');
-        if(zz>mr){var kk=zz-mr;mr=zz;mZ.textContent=zz.toLocaleString();bump(mZ);
+        if(zz>mr){var kk=zz-mr;mr=zz;(function(zz){setTimeout(function(){mZ.textContent=zz.toLocaleString();bump(mZ)},RM?0:360)})(zz);
+          if(!mS.offsetParent)fall(mZ.parentElement,false);
           if(mS.offsetParent){var fg=document.createDocumentFragment();for(var q=0;q<Math.min(kk,16);q++){var ti=document.createElement('i');if(kk<4)ti.className='pop';fg.appendChild(ti)}mS.appendChild(fg);while(mS.children.length>16)mS.removeChild(mS.firstChild)}}
-        if(now-lastMini>250){lastMini=now;setT(mC,String(L[1].n));setT(mM,String(L[2].n));var xx=L[2].n,cc=L[1].n;
-          setH(mX,xx?tf('<b>{r}×</b>Monero',{r:Math.round(zz/xx)}):cc?tf('<b>{r}×</b>Zcash',{r:Math.round(zz/cc)}):'')}}
+        if(now-lastMini>250){lastMini=now;
+          if(mC.__n!==undefined&&L[1].n>mC.__n){fall(mC.parentElement,true);bump(mC)}mC.__n=L[1].n;
+          if(mM.__n!==undefined&&L[2].n>mM.__n){fall(mM.parentElement,true);bump(mM)}mM.__n=L[2].n;
+          setT(mC,String(L[1].n));setT(mM,String(L[2].n));var xx=L[2].n,cc=L[1].n;
+          setH(mX,'')}}
       if(vis){setT(T,fmt(el));if(now-lastSay>250){lastSay=now;var z=L[0].n,c=L[1].n,x=L[2].n;
-        setH(say,x?(c===x?tf('ZKas: <b>{r}×</b> the blocks of Zcash and Monero — every one of them shielded.',{r:Math.round(z/x)}):tf('ZKas: <b>{m}×</b> the blocks of Monero, <b>{c}×</b> Zcash — every one of them shielded.',{m:Math.round(z/x),c:Math.round(z/c)}))
-          :c?tf('<b>{z}</b> ZKas blocks. Zcash has made {c}. Monero hasn’t made one yet.',{z:z.toLocaleString(),c:c})
-          :tf('<b>{z}</b> ZKas blocks — Zcash and Monero haven’t produced a single one yet.',{z:z.toLocaleString()}))}}
+        setH(say,'')}}
       requestAnimationFrame(fr)})(t0);
   })();
 
   /* build: idea explorer — tabs + cards + a console that decrypts each idea's payload and meters its bytes; tours itself until touched */
-  (function(){var root=$('.bx');if(!root)return;var DATA=[{"t": "Un-freezable money", "s": "live", "b": "Every ZKAS is identical — no lineage, no taint, nothing anyone can blacklist or freeze.", "w": "On transparent chains every coin carries a history that can be traced, flagged and frozen. Here there is no history to flag.", "p": ["Shielded notes"], "c": "note:     250 ZKAS\nlineage:  none\ntaint:    none\nfreeze:   impossible"}, {"t": "Split payouts, all-or-nothing", "s": "live", "b": "One payment fans out to many recipients atomically — royalty splits, DAO payouts, supplier chains.", "w": "Private distribution in a single step, with no intermediary ever holding the funds.", "p": ["Atomic bundles"], "c": "bundle:   atomic · 3 outputs\nout[0]:   40%  artist\nout[1]:   35%  label\nout[2]:   25%  studio\nmemo:     royalties Q3"}, {"t": "Frozen-proof checkout", "s": "sdk", "b": "Sub-second, near-zero-fee, chargeback-free payments no acquirer can freeze — with auto-settle to USD.", "w": "Removes the two things that stop merchants: price swings and payment processors that can switch them off.", "p": ["Merchant gateway", "OTC USD rail"], "c": "inv:      ZK-2026-0042\norder:    #88213 · 3 items\ntotal:    129.50 ZKAS\nsettle:   auto → USD"}, {"t": "Front-run-proof wallets", "s": "live", "b": "No public mempool and hidden amounts — MEV can’t exist. A decoy wallet protects you under coercion.", "w": "Front-running and coerced disclosure are solved by the structure of the chain, not by a policy.", "p": ["Shielded notes", "Value-0 notes"], "c": "mempool:  no public view\namount:   hidden\norder:    unseen until block\ndecoy:    wallet B ready"}, {"t": "Gift cards, tickets & licences", "s": "sdk", "b": "Value and right-of-use in one private note — no issuer database of who holds what.", "w": "The note itself is the ticket: transferable, unforgeable, private.", "p": ["Shielded notes", "Encrypted memos"], "c": "ticket:   TKT-9F3A\nevent:    ZKas meetup, Lisbon\nseat:     B12\nholder:   bearer note"}, {"t": "Canary addresses", "s": "sdk", "b": "Give every company its own address — a breach dump names the leaker instantly.", "w": "Elsewhere, chain analysis re-links fresh addresses the moment you spend. Here the link never exists.", "p": ["Unlinkable addresses"], "c": "acme.shop → zkas:qz8…f3a\nbank      → zkas:qp2…9c1\nforum     → zkas:qm7…04e\nleak      → names its source"}, {"t": "Revealable notarisation", "s": "live", "b": "Commit a hidden fact to proof-of-work and reveal it later — to whoever you choose.", "w": "Prove priority and integrity without ever publishing the content.", "p": ["Message signing", "Encrypted memos"], "c": "notary:   sha256\n9f2c41d07ab3e5c86f1d2b90e47a3c58\nfile:     contract-v3.pdf\nreveal:   later, to anyone"}, {"t": "Private payroll & donations", "s": "sdk", "b": "Staff can’t be ranked by wallet — and a donor can still prove the gift.", "w": "Compliance without a public ledger: disclosure becomes a deliberate, scoped act.", "p": ["Viewing keys", "Payment proofs"], "c": "payslip:  2026-10\nemployee: EMP-117\ngross:    4,200 ZKAS\nauditor:  viewing key"}, {"t": "Sealed-bid auctions", "s": "sdk", "b": "Bids stay secret until the close — tenders, procurement, drops.", "w": "Impossible on a transparent chain, where the public mempool exposes every bid.", "p": ["Encrypted memos", "Unlinkable addresses", "Atomic bundles"], "c": "tender:   T-2026-17\nbid:      ********\nstatus:   sealed\nreveal:   at close only"}, {"t": "Trustless burn address", "s": "live", "b": "An address anyone can recompute and no one can spend — destroy value provably.", "w": "Verifiable burns for fee sinks, commitments and proofs-of-burn — no trusted party.", "p": ["Burn address"], "c": "burn:     NUMS point\nspendable: never\namount:   1,000 ZKAS\nproof:    anyone recomputes"}, {"t": "Tripwire notes", "s": "sdk", "b": "Move the money and a document is published — enforced by consensus itself.", "w": "There is no other way to attach a consequence to moving money — and no VM needed.", "p": ["Nullifiers"], "c": "note:     tripwire\ntrigger:  nullifier on spend\ndoc:      dossier.pdf.enc\nresult:   key goes public"}, {"t": "Whistleblower dead-drop", "s": "sdk", "b": "Pay a source with no counterparty graph to subpoena; memos carry files both ways.", "w": "Source protection, bug bounties and journalism — with cover traffic built in.", "p": ["Encrypted memos", "Value-0 notes", "Unlinkable addresses"], "c": "to:       source #7\namount:   0 ZKAS (cover)\nfile:     leak-2026.tar.enc\ngraph:    none to subpoena"}];
+  (function(){var root=$('.bx');if(!root)return;var DATA=[{"t": "Un-freezable money", "s": "live", "b": "Every ZKAS is identical: no lineage, no taint, nothing anyone can blacklist or freeze.", "w": "On transparent chains every coin carries a history that can be traced, flagged and frozen. Here there is no history to flag.", "p": ["Shielded notes"], "c": "note:     250 ZKAS\nlineage:  none\ntaint:    none\nfreeze:   impossible"}, {"t": "Split payouts, all-or-nothing", "s": "live", "b": "One payment fans out to many recipients atomically: royalty splits, DAO payouts, supplier chains.", "w": "Private distribution in a single step, with no intermediary ever holding the funds.", "p": ["Atomic bundles"], "c": "bundle:   atomic · 3 outputs\nout[0]:   40%  artist\nout[1]:   35%  label\nout[2]:   25%  studio\nmemo:     royalties Q3"}, {"t": "Frozen-proof checkout", "s": "sdk", "b": "Sub-second, near-zero-fee, chargeback-free payments no acquirer can freeze, with auto-settle to USD.", "w": "Removes the two things that stop merchants: price swings and payment processors that can switch them off.", "p": ["Merchant gateway", "OTC USD rail"], "c": "inv:      ZK-2026-0042\norder:    #88213 · 3 items\ntotal:    129.50 ZKAS\nsettle:   auto → USD"}, {"t": "Front-run-proof wallets", "s": "live", "b": "No public mempool and hidden amounts, so MEV can’t exist. A decoy wallet protects you under coercion.", "w": "Front-running and coerced disclosure are solved by the structure of the chain, not by a policy.", "p": ["Shielded notes", "Value-0 notes"], "c": "mempool:  no public view\namount:   hidden\norder:    unseen until block\ndecoy:    wallet B ready"}, {"t": "Gift cards, tickets & licences", "s": "sdk", "b": "Value and right-of-use in one private note, with no issuer database of who holds what.", "w": "The note itself is the ticket: transferable, unforgeable, private.", "p": ["Shielded notes", "Encrypted memos"], "c": "ticket:   TKT-9F3A\nevent:    ZKas meetup, Lisbon\nseat:     B12\nholder:   bearer note"}, {"t": "Canary addresses", "s": "sdk", "b": "Give every company its own address, so a breach dump names the leaker instantly.", "w": "Elsewhere, chain analysis re-links fresh addresses the moment you spend. Here the link never exists.", "p": ["Unlinkable addresses"], "c": "acme.shop → zkas:qz8…f3a\nbank      → zkas:qp2…9c1\nforum     → zkas:qm7…04e\nleak      → names its source"}, {"t": "Revealable notarisation", "s": "live", "b": "Commit a hidden fact to proof-of-work and reveal it later to whoever you choose.", "w": "Prove priority and integrity without ever publishing the content.", "p": ["Message signing", "Encrypted memos"], "c": "notary:   sha256\n9f2c41d07ab3e5c86f1d2b90e47a3c58\nfile:     contract-v3.pdf\nreveal:   later, to anyone"}, {"t": "Private payroll & donations", "s": "sdk", "b": "Staff can’t be ranked by wallet, and a donor can still prove the gift.", "w": "Compliance without a public ledger: disclosure becomes a deliberate, scoped act.", "p": ["Viewing keys", "Payment proofs"], "c": "payslip:  2026-10\nemployee: EMP-117\ngross:    4,200 ZKAS\nauditor:  viewing key"}, {"t": "Sealed-bid auctions", "s": "sdk", "b": "Bids stay secret until the close: tenders, procurement, drops.", "w": "Impossible on a transparent chain, where the public mempool exposes every bid.", "p": ["Encrypted memos", "Unlinkable addresses", "Atomic bundles"], "c": "tender:   T-2026-17\nbid:      ********\nstatus:   sealed\nreveal:   at close only"}, {"t": "Trustless burn address", "s": "live", "b": "An address anyone can recompute and no one can spend, to destroy value provably.", "w": "Verifiable burns for fee sinks, commitments and proofs-of-burn, with no trusted party.", "p": ["Burn address"], "c": "burn:     NUMS point\nspendable: never\namount:   1,000 ZKAS\nproof:    anyone recomputes"}, {"t": "Tripwire notes", "s": "sdk", "b": "Move the money and a document is published, enforced by consensus itself.", "w": "There is no other way to attach a consequence to moving money, and no VM needed.", "p": ["Nullifiers"], "c": "note:     tripwire\ntrigger:  nullifier on spend\ndoc:      dossier.pdf.enc\nresult:   key goes public"}, {"t": "Whistleblower dead-drop", "s": "sdk", "b": "Pay a source with no counterparty graph to subpoena; memos carry files both ways.", "w": "Source protection, bug bounties and journalism, with cover traffic built in.", "p": ["Encrypted memos", "Value-0 notes", "Unlinkable addresses"], "c": "to:       source #7\namount:   0 ZKAS (cover)\nfile:     leak-2026.tar.enc\ngraph:    none to subpoena"}];
     var tabs=$$('.bx-tab',root),cards=$$('.bx-card',root),dT=$('#bxT'),dW=$('#bxW'),dP=$('#bxP'),dTag=$('#bxTag'),cB=$('#cxBody'),cN=$('#cxN'),cBar=$('#cxBar'),det=$('.bx-detail',root),tab='pay',cur=-1,auto=true,vis=false,
       enc=window.TextEncoder?new TextEncoder():null;
     function bytes(s){return enc?enc.encode(s).length:s.length}
@@ -1176,7 +1818,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
       for(var j=0;j<txt.length;j++){var ch=txt[j];o+=(j<e||ch===' '||ch==='\n')?ch:G[(Math.random()*G.length)|0]}el.textContent=o;if(onp)onp(k);if(k<1)requestAnimationFrame(fr)})(t0)}
     function pick(i){if(i===cur)return;cur=i;var x=DATA[i];cards.forEach(function(c){c.classList.toggle('on',+c.dataset.i===i)});
       dTag.innerHTML=x.s==='live'?'<span class="itag live">'+esc(tr('live on mainnet'))+'</span>':'<span class="itag">'+esc(tr('sdk · build today'))+'</span>';
-      dec(dT,tr(x.t),'ABCDEFGHKLMNPQRSTUVWXYZ0123456789',RM?0:520);
+      dec(dT,tr(x.t),'ABCDEFGHKLMNPQRSTUVWXYZ0123456789',0);
       var n=bytes(x.c);cBar.style.width=(n/512*100).toFixed(1)+'%';
       dec(cB,x.c,'0123456789abcdef',RM?0:760,function(k){cN.textContent=Math.round(n*k)});
       dW.textContent=tr(x.w);dP.innerHTML=x.p.map(function(p){return '<span>'+esc(tr(p))+'</span>'}).join('');
@@ -1195,7 +1837,7 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
   })();
 
   /* ===== i18n engine: scan English once (blocks with inline markup, loose text, aria-label/title), swap per language ===== */
-  var I18N_EX='script,style,svg,canvas,pre,noscript,[data-v],.rb,.rtiles,.rm-strip,#raceT,#raceSay,.rnext,[id^="rc"],[id^="rm"],#bxTag,#bxT,#bxB,#bxW,#bxP,.sc,.sc-ring,.langpop,#langCode,#cxBody,#cxN';
+  var I18N_EX='script,style,svg,canvas,pre,noscript,[data-v],[data-st],.rb,.rtiles,.rm-strip,#raceT,#raceSay,.rnext,[id^="rc"],[id^="rm"],#bxTag,#bxT,#bxB,#bxW,#bxP,.sc,.sc-ring,.langpop,#langCode,#cxBody,#cxN,.livepay,.ftm .r,.eco-n,.eco-now,.orb-tip';
   var INL={B:1,I:1,EM:1,STRONG:1,SPAN:1,BR:1,SMALL:1,A:1,CODE:1,SUP:1,SUB:1,U:1,CITE:1},LET=/\p{L}/u,UNITS=null,
     BLK=/^(P|H[1-6]|LI|TD|TH|BLOCKQUOTE|LABEL|BUTTON|CITE|SMALL|DT|DD|FIGCAPTION|SUMMARY|A|SPAN|B|EM|STRONG|I|CODE)$/;
   function dtext(n){for(var i=0;i<n.childNodes.length;i++){var c=n.childNodes[i];if(c.nodeType===3&&LET.test(c.nodeValue))return true}return false}
@@ -1276,16 +1918,152 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
 
   /* scroll-reveal (js-gated so content is never hidden without JS) */
   document.documentElement.classList.add('js');
-  (function(){var els=$$('.chips,.statusbar,.vhead,.pts,.cols,.bigproof,.optin,.speedcmp,.tbl-scroll,.funnel,.works,.note,.em-foot');
+  (function(){var els=$$('.ftm,.earn,.wl-shots,.wl-list,.chips,.statusbar,.vhead,.pts,.cols,.bigproof,.optin,.speedcmp,.tbl-scroll,.funnel,.works,.note,.em-foot');
     els.forEach(function(e){e.classList.add('reveal')});
     if(RM){els.forEach(function(e){e.classList.add('in')});return}
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -7% 0px',threshold:.04});
     els.forEach(function(e){io.observe(e)});
   })();
 
+  /* ===== v2 (2026-11-28) ===== */
+  /* the latest real private payment: any transaction after the first in a block. Ages are measured against
+     the newest block's own timestamp, so a visitor's wrong clock cannot skew them. */
+  var PAY={id:null,ts:0,ref:0,at:0};
+  function relT(sec){var u=sec<60?['second',Math.max(1,Math.round(sec))]:sec<3600?['minute',Math.round(sec/60)]:['hour',Math.round(sec/3600)];
+    try{return new Intl.RelativeTimeFormat(I18N.lang,{numeric:'always',style:'long'}).format(-u[1],u[0])}catch(e){return u[1]+' '+u[0][0]}}
+  function payPaint(){var el=$('#livePay'),a=$('#livePayA');if(!el||!PAY.id)return;
+    var age=(PAY.ref-PAY.ts)/1000+(performance.now()-PAY.at)/1000;
+    a.textContent=tf('Latest private payment: {t}',{t:relT(age)});a.href='https://explorer.zkas.info/transactions/'+PAY.id;el.hidden=false}
+  window.__payScan=function(list){if(!list||!list.length)return;var newest=0,best=null;
+    list.forEach(function(b){var t=Number(b.timestamp);if(t>newest)newest=t;if(b.txs&&b.txs.length>1&&(!best||t>best.ts))best={id:b.txs[1].txId,ts:t}});
+    if(!best)return;var fresh=PAY.id&&best.id!==PAY.id&&best.ts>PAY.ts;
+    if(!PAY.id||best.ts>=PAY.ts){PAY.id=best.id;PAY.ts=best.ts;PAY.ref=newest;PAY.at=performance.now()}
+    payPaint();
+    if(fresh&&!RM){var el=$('#livePay');el.classList.add('new');setTimeout(function(){el.classList.remove('new')},1600);
+      $$('.redact .rb').forEach(function(b){var n=b.textContent.length||9,s='';for(var i=0;i<n;i++)s+='0123456789ABCDEF'[(Math.random()*16)|0];b.textContent=s})}};
+  setInterval(payPaint,1000);
+
+  /* mining: the same hash on both networks, from live rewards, hashrates and prices */
+  window.__mk={};
+  function earnH(){var r=$('#earnR');return r?1e11*Math.pow(10,Number(r.value)/60):21e12}
+  function fmtN(n){return n>=100?Math.round(n).toLocaleString('en-US'):n>=10?n.toFixed(1):n.toFixed(2)}
+  window.__earn=function(){var m=window.__mk,box=$('#earn');if(!box||!(m.rw>0&&m.zh>0&&m.zu>0&&m.ku>0&&m.kh>0&&m.kr>0))return;
+    var zDay=m.rw*86400/m.zh,kDay=m.kr*864000/m.kh;            /* coins per H/s per day: ZKas 1 block/s, Kaspa 10 */
+    setV('gain','+'+Math.round(zDay*m.zu/(kDay*m.ku)*100)+'%');
+    var h=earnH(),z=zDay*h,k=kDay*h,usd=z*m.zu+k*m.ku,r=$('#earnR');
+    setV('earnH',fmtHash(h));setV('earnD',fmtN(z)+' ZKAS + '+fmtN(k)+' KAS ≈ $'+(usd>=100?Math.round(usd).toLocaleString('en-US'):usd.toFixed(2)));
+    if(r)r.style.setProperty('--p',(Number(r.value)/3).toFixed(1)+'%');box.hidden=false};
+  (function(){var r=$('#earnR');if(r){r.addEventListener('input',window.__earn);r.setAttribute('aria-label','Your hashrate')}})();
+
+  /* labels that carry live numbers, re-made when the language changes */
+  window.__v2lab=function(){payPaint();if(LV.nn){setV('lifeNodes',tf('{n} nodes in {c} countries',{n:LV.nn,c:LV.nc}));$$('[data-v="lifeNodes"]').forEach(function(e){e.hidden=false})}};
+
+  /* privacy: one lookup, two ledgers. Bitcoin's numbers come into the clear one by one; on ZKas the same rows stay hidden. */
+  (function(){var box=$('#ftm');if(!box)return;var go=$('#ftmGo'),rs=$('#ftmReset'),ran=false,timers=[],DIG='0123456789';
+    var pub=$$('.ftm-p.pub .ftm-more .ftm-row',box),zk=$$('.ftm-p.zk .ftm-more .ftm-row',box);
+    function later(f,ms){timers.push(setTimeout(f,ms))}
+    function outs(done){$$('.ftm-out.a',box).forEach(function(e){e.hidden=done});$$('.ftm-out.b',box).forEach(function(e){e.hidden=!done})}
+    function decode(el,fin){if(RM){el.textContent=fin;return}var t0=performance.now(),N=fin.length;
+      (function fr(now){var k=Math.min(1,(now-t0)/520),lock=Math.floor(k*N),s='';
+        for(var i=0;i<N;i++)s+=i<lock||!/[0-9]/.test(fin[i])?fin[i]:DIG[(Math.random()*10)|0];el.textContent=s;if(k<1)requestAnimationFrame(fr)})(t0)}
+    function reset(){timers.forEach(clearTimeout);timers=[];ran=false;box.classList.remove('run');
+      pub.forEach(function(r){r.classList.remove('on');$('.r',r).textContent=''});zk.forEach(function(r){r.classList.remove('on')});outs(false);rs.hidden=true;go.hidden=false}
+    function run(){if(ran)return;ran=true;box.classList.add('run');go.hidden=true;
+      pub.forEach(function(r,i){later(function(){r.classList.add('on');var e=$('.r',r);decode(e,e.getAttribute('data-n'))},RM?0:220+i*420)});
+      zk.forEach(function(r,i){later(function(){r.classList.add('on')},RM?0:220+i*420)});
+      later(function(){outs(true);rs.hidden=false},RM?0:220+pub.length*420+300)}
+    go.addEventListener('click',run);rs.addEventListener('click',reset);
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();later(function(){run()},1400)}},{threshold:.2,rootMargin:'0px 0px -30% 0px'});io.observe(box);
+  })();
+
   drawEmission();load();loadFeed();
   setInterval(load,15000);
   setInterval(loadFeed,5000);
+})();
+</script>
+<script>(function(){var f=document.getElementById('langFab'),pop=document.getElementById('langPop');if(!f)return;var y=window.scrollY;
+window.addEventListener('scroll',function(){var n=window.scrollY;if(Math.abs(n-y)<8)return;f.classList.toggle('away',n>y&&(!pop||pop.hidden));y=n},{passive:true})})();</script>
+<script>(function(){
+  var root=document.querySelector('.ov-stats');if(!root)return;
+  function put(k,v){var e=root.querySelector('[data-st="'+k+'"]');if(e&&v!=null)e.innerHTML=v}
+  function j(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+  function usd(n){return n>=1e9?'$'+(n/1e9).toFixed(2)+'B':n>=1e6?'$'+(n/1e6).toFixed(2)+'M':n>=1e3?'$'+(n/1e3).toFixed(1)+'K':n>=1?'$'+n.toFixed(2):'$'+n.toPrecision(3)}
+  function hs(n){var u=[['EH/s',1e18],['PH/s',1e15],['TH/s',1e12],['GH/s',1e9]];for(var i=0;i<u.length;i++)if(n>=u[i][1])return (n/u[i][1]).toFixed(1)+' '+u[i][0];return Math.round(n)+' H/s'}
+  function left(s){if(s<=0)return 'now';var d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return d>0?d+'d '+h+'h':h>0?h+'h '+m+'m':m+'m'}
+  var A='https://explorer.zkas.info/api',halv=null;
+  function tick(){if(!halv)return;if(halv.atTailFloor){put('cut','tail');return}
+    put('cut',left(Number(halv.nextHalvingTimestamp)-Date.now()/1000)+'<small>−'+Number(halv.reductionPercent).toFixed(1)+'%</small>')}
+  function load(){
+    // price = last desk trade valued at today's KAS price (best bid if no trade), as in the Discord stat channels
+    Promise.all([j('https://mining-pool.zkas.info/api/otc/price').catch(function(){return null}),j(A+'/info/coinsupply').catch(function(){return null})]).then(function(r){
+      var p=r[0],c=r[1];if(!p)return;var kas=Number((p.last&&p.last.kas)||(p.bid&&p.bid.kas)),px=kas*p.kasUsd;if(!(px>0))return;
+      put('price',usd(px));if(window.__mk){window.__mk.zu=Number(p.zkasUsd)||px;window.__mk.ku=Number(p.kasUsd);window.__earn()}if(c)put('mcap',usd(px*Number(c.circulatingSupply)/1e8))});
+    Promise.all([j(A+'/info/blockdag').catch(function(){return null}),j('/api/kaspa-hashrate').catch(function(){return null})]).then(function(r){
+      if(!r[0])return;var z=Number(r[0].difficulty)*2;put('hash',hs(z));   // one block a second: hashrate = difficulty x 2
+      if(r[1]&&r[1].hashrate>0&&window.__mk){window.__mk.kh=r[1].hashrate*1e12;window.__mk.kr=Number(r[1].blockreward)||0;window.__earn()}if(r[1]&&r[1].hashrate>0)put('share',(z/(r[1].hashrate*1e12)*100).toFixed(1)+'%')});
+    j(A+'/info/halving').then(function(h){halv=h;tick()}).catch(function(){});
+  }
+  load();setInterval(load,60000);setInterval(tick,30000);
+})();</script>
+<script>(function(){var sw=document.querySelector('.cmp-sw'),t=document.querySelector('table.cmp');if(!sw||!t)return;
+t.classList.add('sw');t.setAttribute('data-r','3');
+sw.addEventListener('click',function(e){var b=e.target.closest('button[data-r]');if(!b)return;t.setAttribute('data-r',b.getAttribute('data-r'));
+[].forEach.call(sw.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})();</script>
+<script>(function(){
+  // phone: the race bar steps aside while reading (scrolling down) and returns on scroll up
+  // and it never appears before the reader has scrolled past the race itself (it would sit on the header)
+  var mini=document.querySelector('.rmini'),race=document.querySelector('.ov-race'),mq=matchMedia('(max-width:860px)'),y=window.scrollY;if(!mini)return;
+  function passed(){return !race||race.getBoundingClientRect().bottom<0}
+  function upd(n,down){if(mq.matches)mini.classList.toggle('away',down||!passed())}
+  upd(y,false);
+  window.addEventListener('scroll',function(){var n=window.scrollY;if(Math.abs(n-y)<8&&passed())return;upd(n,n>y);y=n},{passive:true});
+})();</script>
+<script>(function(){
+  /* supporters orbit: one in the spotlight at a time; pointing at a logo or a name takes over */
+  var box=document.getElementById('eco');if(!box)return;var ts=[].slice.call(box.querySelectorAll('.orb-t')),cs=[].slice.call(box.querySelectorAll('.eco-chip')),
+    now=document.getElementById('ecoNow'),orb=document.getElementById('orb'),tip=document.getElementById('orbTip'),raf=0,nf=document.getElementById('ecoNowF'),nn=document.getElementById('ecoNowN'),nk=document.getElementById('ecoNowK'),cur=-1,held=false,tm=null,vis=false;
+  function by(a,k){for(var i=0;i<a.length;i++)if(a[i].getAttribute('data-k')==k)return a[i];return null}
+  function show(k){cur=Number(k);ts.forEach(function(t){t.classList.toggle('on',t.getAttribute('data-k')==k)});cs.forEach(function(c){c.classList.toggle('on',c.getAttribute('data-k')==k)});
+    var c=by(cs,k),t=by(ts,k);if(!c||!t)return;nf.innerHTML=t.querySelector('.orb-u').innerHTML;nn.textContent=c.querySelector('.eco-n').textContent;nk.textContent=c.closest('.eco-g').querySelector('.eco-k').textContent;now.href=c.href;now.hidden=false;tip.firstChild.textContent=nn.textContent;tip.lastChild.textContent=nk.textContent;tip.hidden=false;place();if(!raf)raf=requestAnimationFrame(follow)}
+  function place(){var t=by(ts,cur);if(!t||tip.hidden)return;var o=orb.getBoundingClientRect(),r=t.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,x=r.left-o.left+r.width/2-w/2,y=r.top-o.top-h-r.height*.24;
+    if(y<-h-4||r.top-h-14<0)y=r.bottom-o.top+r.height*.24;x=Math.max(-o.left+8,Math.min(x,window.innerWidth-o.left-w-8));tip.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)'}
+  function follow(){raf=0;if(tip.hidden||!vis)return;place();raf=requestAnimationFrame(follow)}
+  function next(){if(held||document.hidden)return;show((cur+1)%cs.length)}
+  function hold(k){held=true;show(k)}function free(){held=false}
+  ts.concat(cs).forEach(function(e){var k=e.getAttribute('data-k');e.addEventListener('mouseenter',function(){hold(k)});e.addEventListener('mouseleave',free);e.addEventListener('focus',function(){hold(k)});e.addEventListener('blur',free)});
+  show(0);
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!tm)tm=setInterval(next,2600);if(!vis&&tm){clearInterval(tm);tm=null}if(vis&&!raf)raf=requestAnimationFrame(follow)},{threshold:.15}).observe(box);
+})();</script>
+<script>(function(){
+  /* v3: fact cards scroll to their section; the compare table opens its technical rows */
+  [].forEach.call(document.querySelectorAll('.four-c[data-go]'),function(a){a.addEventListener('click',function(e){var t=document.querySelector('.tab[data-view="'+a.getAttribute('data-go')+'"]');if(t){e.preventDefault();t.click()}})});
+  var b=document.getElementById('cmpMore'),t=document.querySelector('table.cmp');if(b&&t)b.addEventListener('click',function(){var on=t.classList.toggle('all');b.classList.toggle('on',on);b.setAttribute('aria-expanded',on?'true':'false')});
+})();</script>
+<script>
+(function(){
+  /* the crowd you hide in: ZKas note tree (vote service) vs Zcash's Ironwood pool (this server's copy, every 30 min) */
+  var box=document.getElementById('pc');if(!box)return;
+  var zk=null,rate=1.66,iw=null,share=null;
+  function g(id){return document.getElementById(id)}
+  function fmt(n){return Math.round(n).toLocaleString('en-US')}
+  function paint(){
+    if(zk!=null){g('pcZk').textContent=fmt(zk);g('pcZkD').textContent='+'+fmt(Math.round(rate*86400/100)*100)}
+    if(iw){g('pcZc').textContent=fmt(iw.notes);g('pcZcD').textContent='+'+fmt(Math.round(iw.perDay/100)*100)}
+    if(zk!=null&&iw){g('pcDzc').style.width=Math.max(4,100*Math.sqrt(iw.notes/zk)).toFixed(1)+'%';
+      g('pcR').textContent=Math.round(zk/iw.notes)+'×';
+      g('pcG').textContent=iw.perDay>0?(rate*86400/iw.perDay).toFixed(1)+'×':'—'}
+    if(share!=null)g('pcS').textContent=Math.round(share*100)+'%'}
+  function j(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+  function load(){
+    j('/vote/snapshot').then(function(sn){
+      return j('/vote/polls').catch(function(){return[]}).then(function(polls){
+        var ref=(polls||[]).filter(function(p){return p.snapshot_leaves>0&&p.snapshot_daa<sn.daa}).sort(function(a,b){return a.snapshot_daa-b.snapshot_daa})[0];
+        if(ref)rate=(sn.leaves-ref.snapshot_leaves)/(sn.daa-ref.snapshot_daa);
+        zk=sn.leaves+Math.max(0,(sn.tip_daa||sn.daa)-sn.daa)*rate;paint()})}).catch(function(){});
+    j('/zcash-pools.json').then(function(d){if(d&&d.pools&&d.pools.ironwood&&Date.now()-d.asOf<6*3600*1000){iw=d.pools.ironwood;share=d.shieldedShare;paint()}}).catch(function(){})}
+  load();setInterval(load,120000);
+  /* about one block a second: the ZKas count climbs between refreshes */
+  setInterval(function(){if(zk!=null&&!document.hidden){zk+=rate;g('pcZk').textContent=fmt(zk)}},1000);
 })();
 </script>
 </body>

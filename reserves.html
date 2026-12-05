@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZKas Growth Fund</title>
+<title>ZKas growth fund</title>
+<link rel="canonical" href="https://zkas.info/reserves.html">
+<meta property="og:image" content="https://zkas.info/og-image.png">
+<meta property="og:title" content="ZKas growth fund">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The ZKas growth fund, updated live.">
 <style>
   :root{
@@ -77,6 +81,7 @@ h1,h2{font-family:'Clash Display','General Sans',ui-sans-serif,system-ui,sans-se
     <div class="usd">Both cards above, at the desk's best bid — what they would actually fetch if sold. Desk fees below are not counted: they are revenue on its way to the fund, not fund holdings.</div>
   </div>
 
+  <div style="border:1px solid #f59e0b;background:rgba(245,158,11,.10);border-radius:12px;padding:14px 16px;margin:16px 0;line-height:1.55"><b>The OTC desk is closing.</b> ZKAS now trades on centralized exchanges, so the desk is no longer needed, and we don't want our infrastructure to stay a target for attacks. Trading and new deposits are off; raffles and auctions continue. Withdrawals stay open: <b>please withdraw your full balance</b> from the bot's Withdraw button (Telegram <a href="https://t.me/ZKas_OTC_bot">@ZKas_OTC_bot</a> or the Discord #otc channel).</div>
   <h2>OTC desk fees</h2>
   <p class="seclead">Earned by the desk and not yet swept into the fund. The same three assets, so the two lines read against each other.</p>
   <div class="grid">
@@ -136,7 +141,7 @@ var USDT_SPENT   = 3400;   // already spent (3000 NonKYC listing + 400)
 var FUND_ZKAS_LAST = 8973550.79786369;
 var FUND_ZKAS_LAST_ON = '2026-09-29';
 
-// Swept off the desk into the Pionex listing campaign. Shown so the money
+// Swept off the desk into the listing campaign. Shown so the money
 // that left the fee accounts is still accounted for on this page.
 var SENT_ZKAS = 794300.7964215;
 var SENT_KAS  = 16245;
@@ -180,7 +185,7 @@ function render(d) {
   // accounts has a destination rather than just disappearing.
   set('sent-zkas', n(SENT_ZKAS) + '<span class="unit">ZKAS</span>');
   set('sent-kas', '+ ' + n(SENT_KAS) + ' KAS + ' + n(SENT_USDT) + ' USDT · funding the '
-    + '<a href="/fundraising">Pionex listing</a>');
+    + '<a href="/fundraising">listing fundraiser</a>');
   set('total', '≈ $' + n(fundUsd + fundKasUsd, 0));
 
   // ---- desk fees, the same three assets ----------------------------------

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fair launch: no premine, 100% to miners | ZKas</title>
+<link rel="canonical" href="https://zkas.info/fair-launch/">
+<meta property="og:image" content="https://zkas.info/og-image.png">
+<meta property="og:title" content="Fair launch: no premine, 100% to miners | ZKas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="ZKas had no premine, no presale, no ICO, no IEO, no private round, no founder allocation and no airdrop. Every ZKAS was mined from block one in a Bitcoin-anchored genesis anyone can verify — and from the ZKrise upgrade, 100% of every block goes to the miner. ZKAS was never sold and is not a security.">
+<link rel="icon" href="/favicon.ico">
+<style>
+    :root {
+      color-scheme: dark;
+      --bg: #07100e;
+      --panel: #0c1815;
+      --panel-2: #10211c;
+      --line: #203a32;
+      --line-soft: #173028;
+      --ink: #f1f8f5;
+      --muted: #91aaa0;
+      --faint: #61776e;
+      --mint: #18d8bd;
+      --mint-soft: rgba(24,216,189,.11);
+      --blue: #8eafff;
+      --amber: #f1ba70;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { position: relative; margin: 0; min-height: 100vh; color: var(--ink);
+      background: radial-gradient(70% 60% at 50% 0%, rgba(24,216,189,.05), transparent 70%), var(--bg);
+      font: 14px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 13px; border: 1px solid var(--mint); border-radius: 8px; background: var(--mint); color: #06130f; font-size: 12px; font-weight: 750; }
+    .button:hover { filter: brightness(1.08); }
+    .button.secondary { border-color: var(--line); background: transparent; color: var(--ink); font-weight: 500; }
+    .button.secondary:hover { border-color: var(--line-strong, var(--mint)); background: var(--mint-soft); }
+    button.button { font-family: inherit; cursor: pointer; letter-spacing: inherit; }
+    .proof-backdrop { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center;
+      padding: 18px; background: rgba(3,8,7,.74); backdrop-filter: blur(5px); }
+    .proof-backdrop.is-open { display: flex; animation: proofFade .16s ease-out; }
+    @keyframes proofFade { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes proofRise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+    .proof-modal { position: relative; width: min(700px, 100%); max-height: min(86vh, 800px); overflow-y: auto;
+      border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--ink);
+      box-shadow: 0 24px 70px rgba(0,0,0,.46); animation: proofRise .2s ease-out; }
+    @media (prefers-reduced-motion: reduce) { .proof-backdrop.is-open, .proof-modal { animation: none } }
+    .proof-head { position: sticky; top: 0; z-index: 2; padding: 22px 24px 15px;
+      background: var(--panel); border-bottom: 1px solid var(--line-soft); border-radius: 14px 14px 0 0; }
+    .proof-eyebrow { display: block; margin-bottom: 8px; color: var(--faint);
+      font: 500 9.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+    .proof-head h3 { margin: 0 0 6px; font-size: 18px; letter-spacing: -.02em; line-height: 1.3; }
+    .proof-head p { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+    .proof-body { padding: 4px 24px 22px; }
+    .proof-lede { margin: 15px 0 2px; font-size: 13px; line-height: 1.62; color: var(--muted); }
+    .proof-item { padding: 15px 0; border-bottom: 1px solid var(--line-soft); }
+    .proof-item:last-of-type { border-bottom: 0; padding-bottom: 4px; }
+    .proof-item h4 { margin: 0 0 6px; font-size: 13.5px; letter-spacing: -.01em; color: var(--ink); }
+    .proof-item h4 .proof-idx { margin-right: 8px; color: var(--faint); font: 500 11px var(--mono); }
+    .proof-item p { margin: 0 0 8px; font-size: 12.8px; line-height: 1.62; color: var(--muted); }
+    .proof-item p:last-child { margin-bottom: 0; }
+    .proof-item strong { color: var(--ink); font-weight: 600; }
+    .mono-block { font-family: var(--mono); font-size: 10.5px; line-height: 1.62;
+      white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-all;
+      background: var(--panel-2); border: 1px solid var(--line-soft); border-radius: 8px;
+      padding: 10px 12px; margin: 9px 0; color: var(--ink); }
+    .mono-cap { display: block; margin-bottom: 5px; color: var(--faint); font-size: 9px;
+      letter-spacing: .09em; text-transform: uppercase; }
+    .proof-modal a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px;
+      text-decoration-color: var(--line); }
+    .proof-modal a:hover { text-decoration-color: var(--ink); }
+    .proof-modal .proof-foot a { text-decoration: none; }
+    .proof-close { position: absolute; top: 15px; right: 15px; z-index: 3; width: 28px; height: 28px;
+      display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line);
+      border-radius: 8px; background: var(--panel); color: var(--muted);
+      font-family: inherit; font-size: 16px; line-height: 1; cursor: pointer; text-decoration: none; }
+    .proof-close:hover { border-color: var(--muted); color: var(--ink); text-decoration: none; }
+    .proof-foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding-top: 15px;
+      border-top: 1px solid var(--line-soft); }
+    @media (max-width: 640px) {
+      .proof-backdrop { padding: 12px; }
+      .proof-modal { max-height: 88vh; }
+      .proof-head { padding: 19px 16px 12px; }
+      .proof-body { padding: 3px 16px 19px; }
+      .proof-foot .button { flex: 1 1 100%; }
+    }
+</style>
+<link rel="stylesheet" href="/fonts/brand-type.css">
+<style>
+/* Brand type (see /fonts/brand-type.css). These pages named Inter or a system stack that is not
+   loaded here, so every visitor got whatever sans-serif their OS had. */
+:root{--sans:'General Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+body{font-family:var(--sans)}
+h1,h2{font-family:'Clash Display','General Sans',ui-sans-serif,system-ui,sans-serif;letter-spacing:-.01em;word-spacing:.1em;line-height:1.15}
+/* Readability (measured in a browser 2026-10-17). --faint was 3.5-4.0:1 on these backgrounds in
+   both themes, under WCAG's 4.5:1; these clear it on bg, panel and panel-2 and stay dimmer than --muted. */
+:root{--faint:#7d948b}
+:root[data-theme="light"]{--faint:#52655b;--mint:#0a7364}
+/* The proof's body copy was 12.8px and its labels 9-9.5px: the smallest text on the site. */
+.proof-eyebrow{font-size:11.5px;letter-spacing:.08em}
+.proof-head p{font-size:14px}
+.proof-lede{font-size:14.5px}
+.proof-item h4{font-size:15px}
+.proof-item h4 .proof-idx{font-size:12px}
+.proof-item p{font-size:14.5px}
+.mono-block{font-size:12px}
+.mono-cap{font-size:11px;letter-spacing:.07em}
+.button{font-size:13.5px}
+</style>
+</head>
+<body>
+
+<div class="proof-backdrop is-open" id="proofModal" role="dialog" aria-modal="true" aria-labelledby="proofTitle">
+  <div class="proof-modal">
+    <a class="proof-close" href="/" aria-label="Close">&times;</a>
+    <div class="proof-head">
+      <span class="proof-eyebrow">Verifiable &mdash; not a claim</span>
+      <h3 id="proofTitle">Fair launch</h3>
+      <p>No premine. No presale. No ICO, IEO or private round. No founder allocation, no airdrop. Every ZKAS was mined, starting at block one &mdash; and from the ZKrise upgrade, <strong>100% of every block goes to the miner</strong>.</p>
+    </div>
+    <div class="proof-body">
+      <p class="proof-lede">On a chain where balances are hidden by construction, most of this would normally be impossible to check &mdash; a shielded premine is invisible. So ZKas doesn&rsquo;t ask to be believed. It is settled in the genesis block itself and enforced by consensus, in ways anyone can verify without trusting us.</p>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">01</span>Nothing was ever sold</h4>
+        <p>ZKas has never sold a single ZKAS. There was <strong>no ICO, no IEO, no presale, no private or seed round, no public token sale and no airdrop</strong>. No one ever paid a team for coins, and no coins were set aside for founders, investors or advisors.</p>
+        <p>The only way ZKAS has ever entered circulation is <strong>proof-of-work &mdash; mining</strong>. That is the entire distribution.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">02</span>The genesis coinbase is provably unspendable</h4>
+        <p>Genesis nominally issues 1&nbsp;ZKAS and pays it to a one-byte script consisting solely of <strong>OP_FALSE</strong>. No signature or witness can ever satisfy that script, so the genesis output can never be spent &mdash; by anyone, including its authors. The ledger starts at an effective balance of <strong>zero</strong>, not at an allocation.</p>
+        <p>This is transparent data, not shielded &mdash; readable straight from the genesis coinbase payload, with no viewing key.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">03</span>Genesis is anchored to Bitcoin</h4>
+        <p>The genesis coinbase carries this tag:</p>
+        <div class="mono-block"><span class="mono-cap">Genesis coinbase tag</span>zkas-mainnet btc#959713
+00000000000000000001ef962f5604c074751cc75671e798d8b71e592a965a1f</div>
+        <p>That is the height and block hash of <strong>Bitcoin block 959,713</strong>. A Bitcoin block hash cannot be known before that block is mined, so embedding it proves ZKas genesis was built <em>after</em> that moment &mdash; the same construction Bitcoin used with its newspaper headline. It rules out the usual way a &ldquo;fair launch&rdquo; is faked: a chain mined privately in advance, then republished with a backdated genesis.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">04</span>No easy-mining window</h4>
+        <p>ZKas launched with <strong>no low-difficulty start and no difficulty ramp</strong>. Genesis was cut at a real target &mdash; roughly 50&nbsp;TH/s at one block per second &mdash; and ordinary difficulty adjustment governed the chain from block one. There was no interval in which insiders could accumulate cheaply against a deliberately easy chain. The launch, including the Bitcoin-anchored genesis height, was <strong>announced publicly on Discord</strong>, and mining opened to everyone at the same moment.</p>
+        <p>Shortly after launch the network was supported by <strong>K1Pool</strong>, which pointed hashrate at ZKas and helped the young chain reach a healthy, well-distributed difficulty quickly.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">05</span>The miner keeps 100% of every block</h4>
+        <p><strong>Issuance is proof-of-work only &mdash; 60&nbsp;ZKAS per block, to the miner.</strong> A temporary 5% development share was minted block by block alongside the reward (never a held balance, enforced by consensus and visible in the emission schedule from day one). It ends at the <strong>ZKrise upgrade &mdash; DAA 6,983,500, around 15 October 2026</strong>. From that block the entire subsidy goes to the miner, forever. Nothing was ever withheld as a premine.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">06</span>ZKAS is not a security</h4>
+        <p>The things that define an investment contract are simply absent. There was <strong>no investment of money in ZKas</strong> &mdash; nothing was sold; <strong>no common enterprise</strong> whose fortunes holders ride on; and <strong>no promise that anyone&rsquo;s effort will earn holders a profit</strong>.</p>
+        <p>ZKAS is obtained only by spending electricity and hardware to <strong>mine</strong> it &mdash; the protocol pays the miner directly, with no issuer in between &mdash; exactly as one acquires a mined commodity. No team controls supply, no treasury was raised, and no one is obligated to build anything for holders. This describes how the chain works; it is not legal advice.</p>
+      </div></div>
+
+      <div class="proof-item"><div>
+        <h4><span class="proof-idx">&mdash;</span>Status, plainly</h4>
+        <p>Mainnet has been live since late July 2026; earlier public test chains were wound down before this Bitcoin-anchored genesis was cut, and this genesis is final &mdash; no reset is planned. The novel core &mdash; Orchard shielded state kept consistent under GHOSTDAG&rsquo;s parallel, after-the-fact block ordering &mdash; is specified in the whitepaper and covered by the consensus test suite, and the shielded pool runs Zcash&rsquo;s Orchard circuit: its circuit description, parameters and verifying key are byte-identical to the audited upstream, and the node refuses to start with any other verifier. Every end-user wallet is non-custodial (the seed stays on your device; the daemon gets a viewing key only). Run what you can verify.</p>
+      </div></div>
+
+      <div class="proof-foot">
+        <a class="button secondary" href="https://discord.com/channels/1521797800952729612/1521798639679438949/1530921585135980575" target="_blank" rel="noopener">Launch announcement <span>&#8599;</span></a>
+        <a class="button secondary" href="/whitepaper.html#s11" target="_blank" rel="noopener">Whitepaper &sect;11.1 <span>&#8599;</span></a>
+        <a class="button secondary" href="https://zkas.info/code/rusty" target="_blank" rel="noopener">Verify in source <span>&#8599;</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -5,7 +5,7 @@
     {
       "id": "trade",
       "name": "Trade ZKAS",
-      "description": "Buy, sell and swap ZKAS on exchanges or through the official OTC desk.",
+      "description": "Buy, sell and swap ZKAS on exchanges.",
       "categories": [
         "use",
         "store"
@@ -13,7 +13,6 @@
       "status": "Live",
       "tags": [
         "Exchanges",
-        "OTC desk",
         "No account"
       ],
       "action": "Where to trade",
@@ -23,14 +22,6 @@
         {
           "label": "NonKYC",
           "href": "https://nonkyc.io"
-        },
-        {
-          "label": "Neoxa Exchange",
-          "href": "https://neoxa.exchange"
-        },
-        {
-          "label": "ZKas OTC Desk",
-          "href": "https://t.me/ZKas_OTC_bot"
         }
       ]
     },
@@ -146,10 +137,6 @@
         {
           "label": "KekPool",
           "href": "https://kekpool.com"
-        },
-        {
-          "label": "CoreBlock",
-          "href": "https://coreblock.cc"
         },
         {
           "label": "ZKas Stream",

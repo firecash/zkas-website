@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZKas Wallet: download for Android, Windows, macOS and Linux | ZKas</title>
+<meta name="description" content="Get the ZKas Wallet. Your keys stay on your device. One download for your phone or computer, and a one-step check that the file is genuine.">
+<link rel="canonical" href="https://zkas.info/wallet">
+<meta property="og:title" content="ZKas Wallet">
+<meta property="og:description" content="Private money on your phone or computer. Your keys stay on your device.">
+<meta property="og:image" content="https://zkas.info/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo-192.png">
+<link rel="stylesheet" href="/fonts/brand-type.css">
+<style>
+  :root{color-scheme:dark;--bg:#040a08;--panel:#0a1512;--panel-2:#0f1f1a;--line:#1b332c;--ink:#f1f8f5;--body:#a6bab2;--faint:#718a80;
+    --mint:#18d8bd;--mint-ink:#03110e;--mint-soft:rgba(24,216,189,.12);--coral:#ff7a6b;--coral-soft:rgba(255,122,107,.12);
+    --display:"Clash Display","Arial Narrow",system-ui,sans-serif;--sans:"General Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(60rem 40rem at 85% -10%,rgba(24,216,189,.09),transparent 70%);background-repeat:no-repeat}
+  a{color:inherit}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+  .brand{font:600 20px/1 var(--display);text-decoration:none;color:var(--ink)}
+  .brand b{color:var(--mint);font-weight:600}
+  nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+  nav a{text-decoration:none;color:var(--body);padding:8px 0}
+  nav a:hover{color:var(--ink)}
+  h1,h2{font-family:var(--display);font-weight:600;color:var(--ink);margin:0;text-wrap:balance}
+  h1{font-size:clamp(36px,7vw,58px);line-height:1.04}
+  h1 span{color:var(--mint)}
+  h2{font-size:clamp(22px,3.2vw,28px);line-height:1.15}
+  .hero{padding:56px 0 44px}
+  .hero p.lede{margin:16px 0 28px;font-size:18px;max-width:46ch}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:600 17px/1 var(--sans);text-decoration:none;border:1px solid var(--line);color:var(--ink);background:transparent;cursor:pointer}
+  .btn.primary{background:var(--mint);border-color:var(--mint);color:var(--mint-ink)}
+  .btn:hover{border-color:var(--mint)}
+  .btn:focus-visible,label.drop:focus-within{outline:2px solid var(--mint);outline-offset:2px}
+  .meta{margin-top:12px;font:500 13px/1.5 var(--mono);color:var(--faint);min-height:20px}
+  .others{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .others a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+  .others a:hover{border-color:var(--mint)}
+  .others a small{color:var(--faint);font-size:12.5px;margin-left:6px}
+  .or{margin-top:18px;font-size:15px}
+  .or a{color:var(--mint);text-underline-offset:3px}
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  .label{font:500 11.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+  section>.wrap>p{max-width:60ch;margin:10px 0 0}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+  .tabs button{font:500 15px/1 var(--sans);min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--body);cursor:pointer}
+  .tabs button[aria-selected="true"]{background:var(--panel-2);border-color:var(--mint);color:var(--ink)}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px;max-width:62ch}
+  ol.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start;color:var(--ink)}
+  ol.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:500 13px/1 var(--mono);color:var(--body)}
+  ol.steps li span{grid-column:2;min-width:0;color:var(--body);display:block;font-size:15px}
+  code{font:500 13.5px/1.5 var(--mono);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:2px 7px;overflow-wrap:anywhere}
+  label.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;min-height:140px;margin-top:20px;padding:18px;border:1.5px dashed var(--line);border-radius:14px;cursor:pointer;background:var(--panel)}
+  label.drop.over{border-color:var(--mint);background:var(--mint-soft)}
+  label.drop strong{color:var(--ink);font-weight:600;font-size:17px}
+  label.drop input{position:absolute;opacity:0;width:1px;height:1px}
+  .verdict{margin-top:14px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--panel);min-height:74px}
+  .verdict.good{border-color:var(--mint);background:var(--mint-soft)}
+  .verdict.bad{border-color:var(--coral);background:var(--coral-soft)}
+  .verdict b{display:block;color:var(--ink);font-weight:600}
+  .verdict span{display:block;margin-top:6px;font:500 12.5px/1.5 var(--mono);color:var(--body);overflow-wrap:anywhere}
+  details{margin-top:16px;max-width:62ch}
+  summary{cursor:pointer;color:var(--ink);font-weight:500;min-height:44px;display:flex;align-items:center}
+  .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px 28px;margin-top:20px}
+  .ways div{min-width:0}
+  .ways strong{display:block;color:var(--ink);font-weight:600}
+  .ways span{display:block;font-size:15px;margin:4px 0 6px}
+  .ways a{color:var(--mint);text-underline-offset:3px;font-size:15px}
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--faint)}
+  footer a{color:var(--body);text-decoration:none;margin-right:16px}
+  footer a:hover{color:var(--ink)}
+  [hidden]{display:none!important}
+  @media (max-width:560px){nav a.opt{display:none}.btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><b>Z</b>Kas</a>
+  <nav aria-label="ZKas"><a href="/trade">Buy</a><a href="https://explorer.zkas.info/">Explorer</a><a class="opt" href="https://docs.zkas.info/">Docs</a><a class="opt" href="/whitepaper.html">Whitepaper</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <h1>ZKas Wallet.<br><span>Your keys stay with you.</span></h1>
+  <p class="lede">Private money on your phone or computer. No account, no email. 25 languages.</p>
+  <a class="btn primary" id="main" href="/downloads/wallet/latest">Download ZKas Wallet</a>
+  <div class="meta" id="meta">Android · Windows · macOS · Linux</div>
+  <div class="others" id="others">
+    <a data-p="android" href="/downloads/wallet/android">Android <small>.apk</small></a>
+    <a data-p="windows" href="/downloads/wallet/windows">Windows <small>installer</small></a>
+    <a data-p="mac" href="/downloads/wallet/mac">macOS <small>Apple Silicon</small></a>
+    <a data-p="mac-intel" href="/downloads/wallet/mac-intel">macOS <small>Intel</small></a>
+    <a data-p="linux" href="/downloads/wallet/linux">Linux <small>AppImage</small></a>
+    <a data-p="linux-deb" href="/downloads/wallet/linux-deb">Linux <small>.deb</small></a>
+  </div>
+  <p class="or" id="or">Nothing to install? <a href="https://wallet.zkas.info/">Open the wallet in your browser</a>.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="label">After the download</div>
+  <h2>Install it</h2>
+  <div class="tabs" role="tablist" aria-label="Your device">
+    <button role="tab" data-t="android" aria-selected="true">Android</button>
+    <button role="tab" data-t="windows" aria-selected="false">Windows</button>
+    <button role="tab" data-t="mac" aria-selected="false">macOS</button>
+    <button role="tab" data-t="linux" aria-selected="false">Linux</button>
+  </div>
+  <ol class="steps" data-s="android">
+    <li>Open the downloaded file.<span>It is in your notifications or in the Downloads folder.</span></li>
+    <li>If Android asks, allow your browser to install apps.<span>Android asks this once for any app that does not come from a store.</span></li>
+    <li>Tap Install, then Open.</li>
+  </ol>
+  <ol class="steps" data-s="windows" hidden>
+    <li>Run the installer you downloaded.</li>
+    <li>If Windows shows "Windows protected your PC", choose More info, then Run anyway.<span>Windows shows this for apps it has not seen often. Check the file below if you want to be sure.</span></li>
+    <li>Open ZKas Wallet from the Start menu.</li>
+  </ol>
+  <ol class="steps" data-s="mac" hidden>
+    <li>Open the .dmg and drag ZKas Wallet into Applications.</li>
+    <li>The first time, right-click the app and choose Open.<span>macOS asks for this once for apps from outside the App Store.</span></li>
+    <li>Not sure which Mac you have? Apple menu → About This Mac. "Apple M…" is Apple Silicon.</li>
+  </ol>
+  <ol class="steps" data-s="linux" hidden>
+    <li>AppImage: make it runnable, then start it.<span><code>chmod +x ZKas-Wallet-*.AppImage &amp;&amp; ./ZKas-Wallet-*.AppImage</code></span></li>
+    <li>Debian and Ubuntu: install the .deb instead.<span><code>sudo apt install ./ZKas-Wallet-*.deb</code></span></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">Optional, takes ten seconds</div>
+  <h2>Make sure it is genuine</h2>
+  <p>Drop the file you downloaded. This page fingerprints it on your device and compares it with the published release list. The file is not uploaded.</p>
+  <label class="drop" id="drop" for="file">
+    <strong>Drop the file here, or tap to choose it</strong>
+    <span>Works with any ZKas Wallet download.</span>
+    <input type="file" id="file">
+  </label>
+  <div class="verdict" id="verdict" aria-live="polite"><b>Waiting for a file.</b><span>The result appears here.</span></div>
+  <details>
+    <summary>Prefer a terminal?</summary>
+    <p>Run <code>sha256sum</code> (Linux, macOS: <code>shasum -a 256</code>; Windows: <code>certutil -hashfile FILE SHA256</code>) on the file and compare it with the list for your version: <a href="/downloads/wallet/latest" style="color:var(--mint)">SHA256SUMS on the release page</a>.</p>
+  </details>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">Other ways to hold ZKAS</div>
+  <h2>Pick what fits</h2>
+  <div class="ways">
+    <div><strong>In your browser</strong><span>Nothing to install. Works on iPhone too.</span><a href="https://wallet.zkas.info/">Open the browser wallet</a></div>
+    <div><strong>On paper</strong><span>Keys made offline and printed, for savings you rarely touch.</span><a href="/paper-wallet">Make a paper wallet</a></div>
+    <div><strong>On your own server</strong><span>Your node and your wallet service.</span><a href="https://docs.zkas.info/wallet/">Read the guide</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="/downloads/wallet/">All releases</a><a href="/downloads/wallet/latest">What's new</a><a href="/code/wallet">Source code</a><a href="/downloads/">Node and mining bridge</a><a href="/">zkas.info</a>
+</div></footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, ua=navigator.userAgent||'', pf=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'';
+  var NAMES={android:'Android',windows:'Windows',mac:'macOS',linux:'Linux'};
+  var os=/Android/i.test(ua)?'android':/iPhone|iPad|iPod/i.test(ua)?'ios':/Win/i.test(pf+ua)?'windows':/Mac/i.test(pf+ua)?'mac':/Linux|X11/i.test(pf+ua)?'linux':'';
+  var main=$('main'), meta=$('meta');
+  function pick(t){ [].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});
+    [].forEach.call(document.querySelectorAll('ol.steps'),function(o){o.hidden=o.dataset.s!==t}); }
+  [].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){pick(b.dataset.t)})});
+  if(os==='ios'){ main.textContent='Open the wallet in your browser'; main.href='https://wallet.zkas.info/'; meta.textContent='The iPhone app is not out yet. The browser wallet works on iPhone today.'; $('or').hidden=true; }
+  else if(NAMES[os]){ main.textContent='Download for '+NAMES[os]; main.href='/downloads/wallet/'+os; pick(os);
+    var same=document.querySelector('.others a[data-p="'+os+'"]'); if(same&&os!=='mac') same.hidden=true; }
+  var HASH={}, latest=null;
+  function mb(n){return (n/1048576).toFixed(n>10485760?0:1)+' MB'}
+  fetch('/downloads/wallet/releases.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+    var rel=d.releases||d; latest=rel[0];
+    rel.forEach(function(r){ (r.files||[]).forEach(function(f){ HASH[f.sha256]={name:f.name,version:r.version}; }); });
+    if(os==='ios'||!latest) return;
+    var want={android:/android\.apk$/,windows:/windows.*\.exe$/,mac:/macos-aarch64\.dmg$/,linux:/\.AppImage$/}[os];
+    var f=want&&latest.files.filter(function(x){return want.test(x.name)})[0];
+    meta.textContent='Version '+latest.version+(f?' · '+mb(f.size):'')+' · released '+latest.date;
+  }).catch(function(){});
+  var V=$('verdict');
+  function say(c,b,s){ V.className='verdict'+(c?' '+c:''); V.textContent=''; var x=document.createElement('b'); x.textContent=b; V.appendChild(x); var y=document.createElement('span'); y.textContent=s; V.appendChild(y); }
+  function check(file){
+    if(!(window.crypto&&crypto.subtle&&file.arrayBuffer)){ say('', 'This browser cannot check files.', 'Use the terminal command below.'); return; }
+    say('', 'Reading '+file.name+' on your device…', mb(file.size));
+    file.arrayBuffer().then(function(b){return crypto.subtle.digest('SHA-256',b)}).then(function(d){
+      var a=new Uint8Array(d), h=''; for(var i=0;i<a.length;i++) h+=(a[i]<16?'0':'')+a[i].toString(16);
+      var m=HASH[h];
+      if(m&&latest&&m.version===latest.version) say('good','Genuine. '+m.name,'SHA-256 '+h+' matches the published release.');
+      else if(m) say('good','Genuine, but not the newest. This is version '+m.version+'.','SHA-256 '+h+' matches the published release. The newest is '+(latest?latest.version:'on this page')+'.');
+      else if(!latest) say('', 'Could not load the release list.', 'SHA-256 '+h+'. Compare it with SHA256SUMS on the release page.');
+      else say('bad','This is not a ZKas Wallet release. Do not install it.','SHA-256 '+h+' matches nothing in the release list. Download again from this page.');
+    }).catch(function(){ say('', 'The file could not be read.', 'Try again, or use the terminal command below.'); });
+  }
+  $('file').addEventListener('change',function(){ if(this.files[0]) check(this.files[0]); });
+  var D=$('drop');
+  ['dragenter','dragover'].forEach(function(e){D.addEventListener(e,function(v){v.preventDefault();D.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(e){D.addEventListener(e,function(v){v.preventDefault();D.classList.remove('over')})});
+  D.addEventListener('drop',function(v){var f=v.dataTransfer&&v.dataTransfer.files[0]; if(f) check(f);});
+})();
+</script>
+</body>
+</html>
